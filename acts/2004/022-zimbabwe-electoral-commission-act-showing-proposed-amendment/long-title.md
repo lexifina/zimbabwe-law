@@ -1,0 +1,2 @@
+# Long title
+To provide for the terms of office, conditions of service, qualifications and vacation of office of members of the Zimbabwe Electoral Commission, the procedure at meetings of the Zimbabwe Electoral Commission and the appointment of the Chief Elections Officer; and to provide for matters connected with or incidental to the foregoing. To establish the Zimbabwe Electoral Commission and provide for its functions; to amend the Referendums Act [Chapter 2:10] I(Act No. 24 of 1999); and to provide for matters connected with or incidental to the foregoing.
