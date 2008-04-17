@@ -1,0 +1,2 @@
+# Long title
+To provide for support measures for the further indigenisation of the economy; to provide for support measures for the economic empowerment of indigenous Zimbabweans; to provide for the establishment of the National Indigenisation and Economic Empowerment Board and its functions and management; to provide for the establishment of the National Indigenisation and Economic Empowerment Fund; to provide for the National Indigenisation and Empowerment Charter; and to provide for matters connected with or incidental to the foregoing.
