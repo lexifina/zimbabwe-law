@@ -1,0 +1,1 @@
+[CAP 10:27 Access to Information and Protection of Privacy (Registration, Accreditation and Levy) (Amendment) Regulations, 2010 (No. 6) It is hereby notified that the Commission has, with the approval of the Minister of Information and Publicity, in terms of section 91 of the Access to Information and Protection of Privacy Act [Chapter 10:27], made the following regulations:—
