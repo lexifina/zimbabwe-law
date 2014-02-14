@@ -1,0 +1,1 @@
+[CAP 10:27 Access to Information and Protection of Privacy (Registration, Accreditation and Levy) (Amendment) Regulations, 2014 (No. 7) It is hereby that the Minister of Information, Media and Broadcasting Services has, in terms of section 91 of the Access to Information and Protection of Privacy Act [Chapter 10:27], made the following regulations:—
