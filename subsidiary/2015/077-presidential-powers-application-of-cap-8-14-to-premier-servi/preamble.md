@@ -1,0 +1,1 @@
+[CAP.10:20 Presidential Powers (Application of Cap 8:14 to Premier Service Medical Aid Society) Regulations, 2015 HIS Excellency the President, in terms of section 2 of the Presidential Powers (Temporary Measures) Act [Chapter 10:20], hereby makes the following regulations:- Title
