@@ -1,0 +1,1 @@
+Small Claims Court (General) (Amendment) Rules, 2016 (No.5) IT is hereby notified that the Minister of Justice, Legal and Parliamentary Affairs has, in terms of section 31 of the Small Claims Court Act [Chapter 7:12], made the following ru1es:-
