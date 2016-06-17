@@ -1,0 +1,1 @@
+[CAP.12:06 Broadcasting Services (Licensing and Content) (Amendment) Regulations, 2016 (No.4) IT is here by notified that the Minister oflnformation, Media and Broadcasting SeTI'ices has, in terms of section 46( 6) of the Broadcasting SeiV'ices Act [Chapter 12:06], made the following regulations:-
