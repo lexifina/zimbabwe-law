@@ -1,4 +1,4 @@
-# 38E. Offences and penalties under Part VIIIA[76]
+# 38E. Offences and penalties under Part VIIIA[80]
 (1) A person who—
 (a) fails or refuses to register as a dealer with the Zimbabwe Broadcasting Corporation when required to do so in terms of regulations made under section forty-six; or
 (b) fails or refuses to furnish a return or to supply information to the Zimbabwe Broadcasting Corporation in the manner and in the time prescribed under section forty-six or furnishes a false or incomplete return or supplies false or incomplete information to the Corporation; or

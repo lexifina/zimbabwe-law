@@ -1,4 +1,4 @@
-# 4A. Dismissal or suspension of members of Board[17]
+# 4A. Dismissal or suspension of members of Board[20]
 (1) For the purposes of subsections (5) and (6) there shall be a committee, hereafter in this section referred to as "the Independent Disciplinary Committee", consisting of⎯
 (a) a person, not being a member of the Board, appointed by the Committee on Standing Rules and Orders from a list of three registered legal practitioners recommended by the Prosecutor-General, who shall be the chairperson of the Committee; and
 (b) a member of the Board chosen by the Minister from a panel of three members of the Board nominated by the Board; and
