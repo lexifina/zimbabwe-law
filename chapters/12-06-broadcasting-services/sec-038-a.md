@@ -1,4 +1,4 @@
-# 38A. Interpretation in Part VIIIA[64]
+# 38A. Interpretation in Part VIIIA[68]
 In this Part—
 “dealer” includes—
 (a) a person who carries on a trade, business or industry in which receivers are assembled, manufactured, imported, bought, sold, hired or exchanged, or offered or exposed for sale, hire or exchange; or
