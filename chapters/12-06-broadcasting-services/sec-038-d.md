@@ -1,4 +1,4 @@
-# 38D. Appointment of inspectors and powers of inspectors and police officers[73]
+# 38D. Appointment of inspectors and powers of inspectors and police officers[77]
 (a1) The Zimbabwe Broadcasting Corporation may appoint persons employed by it to be inspectors for the purposes of this Part and shall furnish each person so appointed with a certificate signed on behalf of the company stating that he has been appointed as an inspector.
 (1) An inspector or police officer may require a person who he has reasonable cause to suspect is a listener to produce his licence for inspection.
 (2) If a person referred to in subsection (1)(
