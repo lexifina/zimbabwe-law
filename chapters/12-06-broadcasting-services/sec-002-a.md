@@ -1,4 +1,4 @@
-# 2A. Purpose and objectives of Act[11]
+# 2A. Purpose and objectives of Act[14]
 (1) The purpose of this Act is to regulate broadcasting services and provide for the control of the broadcasting service bands in order to attain the following objectives—
 (a) to ensure efficient use of the broadcasting service bands; and
 (b) to encourage the establishment of a modern and effective broadcasting infrastructure, taking into account the convergence of information technology, news media, telecommunications and consumer electronics; and
