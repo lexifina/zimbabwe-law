@@ -1,0 +1,1 @@
+Estate Agents (Professional Conduct) (Amendment) Rules, 2016 (No.6) IT is hereby notified that the Minister of Justice, Legal and Parliamentary Affairs has, in terms of section 70 of the Estate Agents Act [Chapter 27: 17], approved the following rules made by the Estate Agents Council:-
