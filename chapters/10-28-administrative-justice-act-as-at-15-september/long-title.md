@@ -1,0 +1,2 @@
+# Long title
+To provide for the right to administrative action and decisions that are lawful, reasonable and procedurally fair; to provide for the entitlement to written reasons for administrative action or decisions; to provide for relief by a competent court against administrative action or decisions contrary to the provisions of this Act; and to provide for matters connected with or incidental to the foregoing.
