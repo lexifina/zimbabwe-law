@@ -1,0 +1,6 @@
+# 14A. Restriction on import and export of dangerous drugs
+(1) No person shall import into or export from Zimbabwe—
+(a) coca leaves, cannabis plant, raw opium or any drug specified in Part I of the Schedule except under and in accordance with the terms of a licence issued by the Authority;
+(b) prepared opium, prepared cannabis, cannabis resin or any drug specified in Part II of the Schedule.
+(2) Any person who contravenes subsection (1) shall be guilty of unlawful dealing in a dangerous drug as provided in section 156 of the Criminal Law Code.
+(3) If at any time the importation into a foreign country of a dangerous drug referred to in paragraph (a) of subsection (1) is prohibited or restricted by the laws of that country, there shall, while that prohibition or restriction is in force, be attached to every licence which is issued under this Act authorising the export of that drug from Zimbabwe, such conditions as appear necessary for preventing or restricting, as the case may be, the exportation of that drug from Zimbabwe to that country during such time as the importation of that drug into that country is so prohibited or restricted, and any such licences issued before the prohibition or restriction came into force shall, if the Minister by order so directs, be deemed to be subject to the like conditions.
