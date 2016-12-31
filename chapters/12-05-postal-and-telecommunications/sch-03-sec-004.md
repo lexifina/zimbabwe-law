@@ -1,0 +1,2 @@
+# 4. Entry upon land for telecommunication purposes
+When, in accordance with this Schedule, a licensee has been permitted to occupy or use any land or has placed a telecommunication line in position, he shall be entitled to reasonable access to such land or line for the purpose of carrying on his operations on the land or of maintaining, removing, repairing or replacing the telecommunication line.

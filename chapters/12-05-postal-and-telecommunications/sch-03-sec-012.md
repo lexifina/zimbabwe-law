@@ -1,0 +1,2 @@
+# 12. Licensee to authorise persons for purposes of Third Schedule
+The licensee shall furnish every person authorised by him to exercise any of the powers conferred by this Schedule with a certificate signed by or on behalf of the licensee stating that the person has been so authorised, and such person shall produce such certificate at the request of any person affected by the exercise of the said powers.

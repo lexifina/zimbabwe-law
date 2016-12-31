@@ -1,0 +1,6 @@
+# 3. Use of buildings and structures to support telecommunication lines, etc.
+(1) Subject to this paragraph, a licensee may, on one month's written notice to the owner or occupier of the building or structure concerned, attach wires, stays or any other kind of support to any building or other structure for the purpose of facilitating or constructing a telecommunication line.
+(2) If the owner or occupier of any land objects to the exercise of the powers referred to in subparagraph (1), he may lodge written notice of his objection and his reasons therefor with the licensee concerned and, on receipt of such objection, the licensee shall refer the matter to the Authority, whose decision shall be final:
+Provided that an objection shall be lodged within one month of receipt of the notice given in terms of subparagraph (1).
+(3) Before making any decision or order in terms of subparagraph (2), the Authority shall give to all parties concerned a reasonable opportunity of making representations, either in person or in writing.
+(4) Before carrying out any work under, over or along any land reserved for railway purposes, other than maintenance and repair work, a licensee shall give notice in writing to the National Railways of Zimbabwe of the work he intends to carry out.

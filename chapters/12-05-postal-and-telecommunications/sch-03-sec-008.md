@@ -1,0 +1,5 @@
+# 8. Laying of telecommunication lines under streets, etc.
+(1) A licensee may construct and maintain a telecommunication line under any street, road or footpath, and may alter or remove any such telecommunication line:
+Provided that before doing so the licensee shall give reasonable notice to the authority or person that owns or has the care and management of the street, road or footpath concerned.
+(2) In the exercise of the powers conferred by subparagraph (1), the licensee may break or open up any street, road or footpath and alter the position thereunder of any pipe, other than a main sewer, main drain or gas main, and of any electric cable other than an electric main:
+Provided that no alteration in the position of any such pipe or cable shall be made except under the supervision of a person appointed by the person to whom the pipe or cable belongs or by whom it is used, unless no such person is appointed or the person so appointed fails to supervise at the time specified in the notice for the commencement of the work or discontinues supervision during the work.

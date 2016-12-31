@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the establishment of the Postal and Telecommunications Authority and to provide for its functions and management; to provide for the licensing and regulation of cellular telecommunication, postal and telecommunication services; to amend the Broadcasting Act; to provide for the repeal of the Postal and Telecommunication Services Act, the Posts and Telecommunications Corporation Act and the Radiocommunication Services Act; and to provide for matters incidental to or connected with the foregoing.
