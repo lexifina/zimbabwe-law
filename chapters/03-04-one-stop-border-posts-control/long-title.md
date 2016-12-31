@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the conclusion of one or more agreements with one or more adjoining States on the establishment and implementation of one-stop border posts and to give effect to certain provisions of the agreements; to authorise pursuant to such agreements extra-territorial application of the laws of Zimbabwe in one or more adjoining States and to enable the laws of one or more adjoining States to have similar effect inside Zimbabwe; and to provide for matters connected with or incidental to the foregoing.
