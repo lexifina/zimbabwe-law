@@ -1,0 +1,4 @@
+# 2F. Guarantees in connection with schemes
+(1) If a loss is incurred by the SMEDCO in the implementation or administration of a scheme, whether in respect of advances made, assistance given or debts due to the SMEDCO, the amount of the loss shall be paid by the Minister to SMEDCO from moneys appropriated for the purpose by Parliament, and in such event SMEDCO may, subject to the written approval of the Minister responsible for finance, waive its rights of recovery against the borrower concerned in favour of the Minister:
+Provided that, if loans by the State to SMEDCO are written down by an amount equal to the amount of the loss, the Minister shall not make such payment.
+(2) For the purposes of calculating any loss referred to in, and to be made good under, subsection (1), interest which is payable to SMEDCO and the costs of administration incurred by SMEDCO in connection with such loss shall be included.

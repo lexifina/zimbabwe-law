@@ -1,0 +1,3 @@
+# 2M. Accounts and audit of Fund
+(1) The Board shall cause proper books of accounts of the Fund to be kept, together with adequate financial and other records in relation thereto, and, within three months after the end of the financial year to which the accounts relate, shall arrange for the accounts to be submitted to the comptroller and Auditor-General for audit in terms of subsection (2).
+(2) The accounts of the Fund shall be audited by the Comptroller and Auditor-General, who shall have all the powers conferred upon him or her by section 8 of the Audit Office Act as though the assets of the Fund were public moneys or State property.

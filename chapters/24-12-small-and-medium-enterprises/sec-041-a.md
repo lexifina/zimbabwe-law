@@ -1,0 +1,4 @@
+# 41A. When articles purchased by or for borrowers become designated articles
+(1) When making an advance to a borrower for the purchase of tools, implements, machinery or equipment, or to pay for tools, implements, machinery or equipment already purchased, SMEDCO may cause to be registered in its favour a notarial mortgage bond in relation to the tools, implements, machinery or equipment concerned, and the tools, implements, machinery or equipment concerned shall thereupon become designated articles for the purposes of this Part.
+(2) Designated articles shall cease to be such and the notarial bond thereon shall be discharged on the date when the whole amount of the debt owing to the SMEDCO in relation to the designated articles has been paid by the borrower or by any other person.
+(3) No stamp duty or other tax shall be payable by SMEDCO to the State in relation to the registration of the bond referred to in subsection (1).
