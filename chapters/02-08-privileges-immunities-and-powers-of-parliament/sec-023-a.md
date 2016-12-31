@@ -1,0 +1,6 @@
+# 23A. Judicial authority for issuance of warrants by Speaker
+Where Parliament sitting as a court has imposed any fine for the commission of an offence under Part V, and the offender has not paid the fine in full within the period stipulated by Parliament or, if the period is not so stipulated, within twenty-one days of the imposition of the fine, the Clerk or any officer of Parliament authonsed by the Clerk may forthwith transmit to the clerk or registrar of any court having competent jurisdiction to impose the fine a document signed by the Speaker setting out the particulars of the offender, the offence, the fine and the custodial sentence imposed by Parliament in the event of the fine not being paid, whereupon—
+(a) the document shall be entered by the clerk or registrar in the records of that court; and
+(b) as soon as the document has been recorded in terms of paragraph (a) it shall be laid before the court and the court shall thereupon—
+(i) sentence the offender to the term of imprisonment imposed by Parliament in default of payment of the fine; and
+(ii) by endorsement on a copy of the document authorise the Speaker to issue the appropriate warrant of arrest and imprisonment in accordance with this Part.
