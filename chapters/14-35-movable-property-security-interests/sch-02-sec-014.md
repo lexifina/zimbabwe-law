@@ -1,0 +1,6 @@
+# 14. Rights of non-consensual creditors
+(1) The right of a non-consensual creditor has priority over a security interest if, before the security interest is perfected, the non-consensual creditor has registered a notice in the Collateral Registry.
+(2) If a security interest is perfected before the non-consensual creditor registers a notice in the Collateral Registry, the security interest has priority but that priority is limited to credit extended by the secured creditor—
+(a) within thirty working days from the time the secured creditor received a notification from the non-consensual creditor that the non-consensual creditor has registered a notice in the Collateral Registry; or
+(b) pursuant to an irrevocable commitment in a fixed amount or an amount to be fixed pursuant to a specified formula of the secured creditor to extend credit, if the commitment was made before the secured creditor received a notification from the non-consensual creditor that the non-consensual creditor had registered a notice.
+(3) A possessory lien on goods which secures payment or performance of an obligation for services or materials furnished with respect to goods by a person in the ordinary course of the person's business has priority over a security interest in the goods as long as the holder of the possessory lien remains in possession of the goods.

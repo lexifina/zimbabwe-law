@@ -1,0 +1,3 @@
+# 29. Rights as against financial institution that maintains deposit account
+(1) The creation of a security interest in a right to payment of funds credited to a deposit account does not affect the rights and obligations of the financial institution at which that deposit account is maintained without its consent, nor does it obligate the financial institution to provide any information about that deposit account to third parties.
+(2) Any rights of set-off that the financial institution may have are not affected by any security interest that the financial institution may have in a right to payment of funds credited to a deposit account maintained with the financial institution.

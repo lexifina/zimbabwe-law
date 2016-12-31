@@ -1,0 +1,5 @@
+# 43. Relevant time for determining location
+(1) Except as provided in subparagraph (2), references to the location of the collateral or of the debtor in this Part—
+(a) refer to the location at the time the security interest is created, if the creation of the security interest is in issue; or
+(b) refer to the location at the time the security interest is perfected or the priority over it is determined, if the perfection of the security interest or the priority over it among competing secured creditors is in issue.
+(2) If the rights of all competing secured creditors in the collateral are created and perfected and the rights of all other competing claimants are established before a change in the location of the collateral or the debtor, references in this Part to the location of the collateral or of the debtor with respect to the perfection of the security interest or the priority over it among competing secured creditors and other claimants, refer to the location prior to the change in location.

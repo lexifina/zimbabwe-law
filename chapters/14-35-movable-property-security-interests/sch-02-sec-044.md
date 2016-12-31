@@ -1,0 +1,5 @@
+# 44. Law applicable to relationship of third parties and secured creditors
+The law applicable to the relationship between the debtor of a security interest in a receivable, negotiable instrument or negotiable document and the obligor of the receivable, the obligor under the negotiable instrument or the issuer of the negotiable document is the law applicable to—
+(a) the relationship between the obligor of the receivable, the obligor under the instrument or the issuer of the document and the holder of a security interest in the receivable, instrument or document; and
+(b) the conditions under which a security interest in the receivable, instrument or document may be invoked against the obligor of the receivable, the obligor under the instrument or the issuer of the document, including whether an agreement limiting the debtor's right to create a security interest may be asserted by the obligor of the receivable, the obligor under the instrument or the issuer of the document; and
+(c) whether the obligations of the obligor of the receivable, the obligor under the instrument or the issuer of the document have been discharged.
