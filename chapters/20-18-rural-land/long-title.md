@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the acquisition of State land and the disposal of State land; to provide for the control of the subdivision and lease of land for farming or other purposes; to provide for limiting of the number of pieces of land that may be owned by any person and the sizes of such land, and for prohibiting or restricting the rights of non-residents to own, lease or occupy land in Zimbabwe, and to provide for other matters incidental to and connected with the foregoing.
