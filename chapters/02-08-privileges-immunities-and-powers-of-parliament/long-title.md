@@ -1,0 +1,2 @@
+# Long title
+AN ACT to make provision in connection with the privileges, immunities and powers of Parliament, the members and office bearers of Parliament and persons employed in the service of Parliament or in the publication of parliamentary papers; to penalize persons who sit or vote in Parliament knowing or having reasonable grounds for knowing that they are not entitled to do so; and to provide for matters incidental to or connected with the foregoing.
