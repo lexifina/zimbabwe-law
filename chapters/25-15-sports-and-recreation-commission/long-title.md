@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the establishment of the Sports and Recreation Commission and to provide for the functions thereof; to provide for the constitution and functions of the Sports and Recreation Board of Commissioners; to provide for the registration and regulation of national sport and national associations; to provide for National Colours for sport and recreation; and to provide for matters incidental to or connected with the foregoing.
