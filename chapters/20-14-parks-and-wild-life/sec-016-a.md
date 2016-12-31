@@ -1,0 +1,5 @@
+# 16A. Audit of Authority's accounts
+(1) Subject to the Audit and Exchequer Act, the Authority shall appoint as auditors one or more persons approved by the Minister who are registered as public auditors in terms of the Public Accountants and Auditors Act.
+(2) The accounts kept by the Authority in terms of subsection (1) of section sixteen shall be examined by the auditors appointed in terms of subsection (1).
+(3) The auditors appointed in terms of subsection (1) shall make a report to the Board and the Minister on the statement of accounts prepared in terms of subsection (2) of section sixteen and such report shall state whether or not in their opinion the statement of accounts gives a true and fair view of the Authority's affairs.
+(4) In addition to the report referred to in subsection (3), the Minister may require the Board to obtain from its auditors appointed in terms of subsection (1) such other reports, statements or explanations in connection with the Authority's operations, funds and property as the Minister may consider expedient, and the Board shall forthwith comply with any such requirement.
