@@ -1,0 +1,2 @@
+# Article V — Accommodation facilities for the Bank's personnel
+Upon entry into force of the present Agreement, the Government shall assist the Bank in identifying suitable accommodation and making such accommodation available to Bank Staff in the diplomatic zones of Harare. The Government undertakes to permit the Bank to purchase in its name up to six (6) immovable residential properties and to lease the same to Bank Staff.

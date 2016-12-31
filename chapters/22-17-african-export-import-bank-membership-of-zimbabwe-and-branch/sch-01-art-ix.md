@@ -1,0 +1,3 @@
+# Article IX — Freedom of property, assets and operations from restriction
+1. To the extent necessary to implement the purpose of the Bank and carry out its functions, each Participating State shall waive, and refrain from imposing, any administrative, financial or other regulatory restrictions that are likely to hinder in any manner the smooth functioning of the Bank or impair its operations.
+2. To this end, the Bank, its property, assets, operations and activities shall be free from restrictions, regulations, supervision or controls, moratoria and other legislative, executive, administrative, fiscal and monetary restrictions of any nature.

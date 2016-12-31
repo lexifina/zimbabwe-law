@@ -1,0 +1,3 @@
+# Article VII
+1. The Harare Branch shall be entitled to install and operate such equipment for its exclusive official use as may be necessary for the proper performance of its functions hereunder.
+2. Without prejudice to the generality of the provisions of paragraph (1) of this Article, the Bank shall have the authority to install and operate at the Harare Branch a radio sending and receiving station or stations subject to the provisions of Article 44 of the international telecommunications convention relating to harmful interference. At the request of the President, the Government shall assign suitable frequencies for the operation of any such station. It shall communicate frequencies without delay to the International Frequencies Registration Board.

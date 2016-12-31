@@ -1,0 +1,2 @@
+# Article XVI
+All officials of the professional category and experts and consultants of the Bank serving at the Harare Branch shall be provided by the Ministry of Foreign Affairs of Zimbabwe with an identity card certifying that they are officials of the Bank, experts or consultants - as the case may be — and that they are entitled to the immunities, exemptions and privileges provided in this Agreement.

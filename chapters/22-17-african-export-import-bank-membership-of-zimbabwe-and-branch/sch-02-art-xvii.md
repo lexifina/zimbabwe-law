@@ -1,0 +1,2 @@
+# Article XVII
+The immunities, exemptions and privileges accorded in Article XV of this Agreement are granted in the interests of the Bank and the Harare Branch and not for the personal benefit of the persons concerned. The Executive Vice-President shall with the consent of the President have the duty to waive the immunity of any such person in any case where, in his opinion, such immunity would impede the course of justice and can be waived without prejudice to the overriding interests of the Bank.
