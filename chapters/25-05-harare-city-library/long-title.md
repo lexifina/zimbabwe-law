@@ -1,0 +1,2 @@
+# Long title
+AN ACT to establish a board of trustees for the control and management of the Harare City Library; to transfer the assets and liabilities of the trust established under the Queen Victoria Memorial Act, 1951, to the aforesaid board of trustees and to the Trustees of the National Museum of Southern Rhodesia established under the National Museum Act; and for matters incidental and supplemental to the foregoing.
