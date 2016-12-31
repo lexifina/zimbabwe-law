@@ -1,0 +1,3 @@
+# 9A. Entitlement to and nature of civil remedies for infringement
+(1) Subject to this Act, an infringement of a registered trade mark shall be actionable at the suit of the proprietor and any registered user of the mark.
+(2) Subject to this Act, in any proceedings for an infringement of a registered trade mark there shall be available to the plaintiff all such remedies by way of damages, interdict, attachment, the rendering of account, the delivery of improperly marked goods or of articles used or intended to be used for marking goods or otherwise, as are available in respect of the infringement of any other proprietary right.

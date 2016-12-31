@@ -1,0 +1,2 @@
+# 15A. Prohibition of registration of State emblems, etc.
+A mark cannot be validly registered if it is identical with, or is an imitation of or contains as a element, an armorial bearing, flag and other emblem, a name or abbreviation or initials of the name of, or official sign or hallmark adopted by any State, intergovernmental organisation or organisation created by an international convention, unless authorised by the competent authority of that State or organisation.
