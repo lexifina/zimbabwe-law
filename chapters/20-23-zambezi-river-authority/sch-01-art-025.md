@@ -1,0 +1,3 @@
+# Article 25
+1. The Contracting States shall, jointly and individually, provide the Authority, at its request, guarantees in respect of all local and foreign loans in the proportion of fifty per cent. to fifty per cent. respectively, and in like manner, they shall ensure the foreign exchange convertibility necessary for payment of the obligations assumed by the Authority.
+2. In the event of the Council agreeing that the Authority be provided with additional capital from the Contracting States or that guarantees should be given by the States in respect of loans or credits to be obtained by the Authority from other sources, such additional capital or guarantees shall be jointly provided or given by the Contracting States in equal proportions.

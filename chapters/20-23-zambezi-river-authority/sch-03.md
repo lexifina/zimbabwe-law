@@ -1,0 +1,10 @@
+# Annexure II (Article 23)
+Working arrangements for the sharing of water from Kariba Dam
+1. The water forecast to be available for the production of energy within each period of twelve months commencing on the first day of January of each year shall be shared in equal proportions.
+2. The Authority shall, at the commencement of each period of twelve months referred to above, submit a written statement to ZESA and ZESCO advising them of the amount of water it forecasts will be available for the production of energy during that period. The written statement shall show in summary how the Authority arrived at its forecast, and that forecast shall be reviewed every three months in the light of current hydrological predictions.
+3. The existing maximum and minimum operating levels of 488,5m. and 475,5m. (Kariba datum) for the reservoir are set as the limiting operating levels for the purposes of these working arrangements.
+4. In determining the amount of water that the Authority forecasts to be available for the production of energy in a given period, the Authority shall take into account the next but one rainy season (i.e. the period of eighteen months as from the 1st January of the period concerned).
+5.
+6. If either country foresees that it is unlikely to use a portion of its full annual water allocation, it may offer such portion to the other country for the latter's utilization at rates to be agreed from time to time in import/export tariff agreements. If the annually allocated water is not utilized it will be forfeited.
+7. In the spirit of acquiring maximum benefit for the two States, the Kariba generating schemes shall, as much as is reasonably practicable, be operated in conjunction with the other generating schemes (e.g. Hwange, Kafue Gorge and any other future schemes). The resulting transfer of energy from one scheme to the other will be chargeable at rates to be agreed from time to time through electricity import/export tariff agreements.
+8. In the event of any dispute over the interpretation or implementation of these working arrangements, the dispute shall be referred to the Council for resolution.

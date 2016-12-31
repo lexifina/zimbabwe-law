@@ -1,0 +1,4 @@
+# Article 20
+1. The Contracting States undertake to declare for public utility the areas necessary for hydroelectric development, its ancillary works and their operation, and to execute, within the areas of their respective jurisdictions, all administrative and judicial acts required to expropriate property and its improvements or to establish servitudes or easements thereon.
+2. Subject to sub-article 3, each Contracting State undertakes to acquire by purchase expropriation or other means in accordance with its own laws, any properties and rights connected therewith within its territory that may be necessary for the operations of the Authority.
+3. The Contracting States undertake to meet the costs of compensation in respect of any expropriation, purchase or any other means of acquisition under this Article in equal shares, with the expropriation of water rights being charged to the cost of operation and maintenance as appropriate.
