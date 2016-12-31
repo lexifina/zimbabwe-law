@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the establishment of the National Arts Council of Zimbabwe to foster, develop and improve the knowledge, understanding and practice of the arts in Zimbabwe; to provide for the structure and functions of the National Arts Council; to provide for a Board to manage and control the affairs of the National Arts Council; to provide for the registration and regulation of arts organisations; and to provide for matters incidental to or connected with the foregoing.
