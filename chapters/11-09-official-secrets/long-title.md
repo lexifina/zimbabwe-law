@@ -1,0 +1,2 @@
+# Long title
+AN ACT to prohibit the disclosure for any purpose prejudicial to the safety or interests of Zimbabwe of information which might be useful to an enemy; to make provision for the purpose of preventing persons from obtaining or disclosing official secrets in Zimbabwe; to prevent unauthorized persons from making sketches, plans or models of and to prevent trespass upon defence works, fortifications, military reserves and other prohibited places; and to provide for matters incidental to the foregoing.
