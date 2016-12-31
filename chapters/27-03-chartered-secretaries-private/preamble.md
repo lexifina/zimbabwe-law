@@ -1,0 +1,7 @@
+# Preamble
+WHEREAS there is no institute incorporated in Zimbabwe which has the power to prescribe the qualifications of persons who carry on the practice of secretary-ship and administration of companies and other bodies and to exercise disciplinary powers in relation to such persons:
+AND WHEREAS it is desirable that there should be an institute incorporated in Zimbabwe which may exercise such functions and powers in relation to such persons;
+AND WHEREAS it is expedient to establish such an institute as a body corporate with the name "The Instiute of Chartered Secretaries and Administrators in Zimbabwe" and to define its objects and powers, to provide for the registration of Chartered Secretaries, to prescribe the classes of membership of such Institute and the qualifications therefor and the rights, privileges and obligations of members;
+AND WHEREAS it is expedient to facilitate and promote the co-operation between that Institute and the Institute of Chartered Secretaries and Administrators established by Royal Charter on the 4th November, 1902;
+AND WHEREAS it is expedient to provide for the establishment and election of a council to manage and regulate the affairs of that Institute, to establish and keep a register of Chartered Secretaries and to exercise disciplinary powers in relation to registered Chartered Secretaries;
+AND WHEREAS it is expedient to define the matters with respect to which that Institute may make by-laws.
