@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the protection of the armorial bearings of Zimbabwe and certain emblems and titles; to provide for a Registrar of Names, Uniforms, Badges and Heraldic Representations; to assign the functions of the Registrar; to provide for the registration and protection of names, uniforms, badges and heraldic representations; and to provide for matters incidental to the foregoing.
