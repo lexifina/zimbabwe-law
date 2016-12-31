@@ -1,0 +1,3 @@
+# Long title
+AN ACT to provide for the establishment of the Sovereign Wealth Fund of Zimbabwe and its objects, management and control; to provide for the Board of the Sovereign Wealth Fund of Zimbabwe and its functions; to provide for the appointment of the Chairperson, Chief Executive Officer, staff of the Board and investment managers of the Fund; to provide for the allocation and disbursement of money from the Fund; to amend the Banking Act (No. 9 of 1999) and the Reserve Bank Act (No. 5 of 1999); and to provide for matters incidental to or connected with the foregoing.
+ENACTED by the Parliament and the President of Zimbabwe.

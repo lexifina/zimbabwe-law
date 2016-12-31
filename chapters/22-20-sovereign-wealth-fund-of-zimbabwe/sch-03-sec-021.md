@@ -1,0 +1,2 @@
+# 21. GAFF 21
+SWFs view shareholder ownership rights as a fundamental element of their equity investments' value. If an SWF chooses to exercise its ownership rights, it should do so in a manner that is consistent with its investment policy and protects the financial value of its investments. The SWF should publicly disclose its general approach to voting securities of listed entities, including the key factors guiding its exercise of ownership rights.
