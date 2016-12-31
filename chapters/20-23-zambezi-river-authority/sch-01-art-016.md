@@ -1,0 +1,3 @@
+# Article 16
+1. The Contracting States shall expedite the granting of work and residence permits and duty passes to employees of the Authority who require them for the purpose of the performance of their duties, and may not unreasonably withhold such permits or passes. The Authority may, where appropriate, seek the assistance of the Council in obtaining the grant of the said permits and passes.
+2. The Contracting States shall ensure the free and unhindered movement between and within their respective territories of employees, motor vehicles, equipment, apparatus, vessels and aircraft of the Authority, in the performance of the business of the Authority.

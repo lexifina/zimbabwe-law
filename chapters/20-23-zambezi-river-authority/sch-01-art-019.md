@@ -1,0 +1,2 @@
+# Article 19
+The two States undertake to protect the Authority, its Board members, employees or agents from civil or criminal liability in respect of anything done in good faith and without negligence pursuant to the provisions of this Agreement, save that such protection from liability shall not have the effect of preventing any person from obtaining redress in a court of competent jurisdiction for any breach of contract.

@@ -1,0 +1,4 @@
+# Article 22
+1. The Contracting States undertake to ensure co-operation between the National Electricity Undertakings in securing working arrangements for the operation and maintenance of the interconnected systems for the generation and transmission of energy within the two States.
+2. Until such time as other working arrangement relating to the above-mentioned co-operation are devised and agreed to by the National Electricity Undertakings, the working arrangements specified in Annexure I shall form the basis of that co-operation.
+3. In addition to the working arrangements referred to in sub-articles 1 and 2, the National Electricity Undertakings may also devise and agree on specific working arrangements for the operation and maintenance of the interconnectors at Kariba Dam and at any other future dams constructed on the Zambezi River.

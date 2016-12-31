@@ -1,0 +1,2 @@
+# Article 31
+If, for compelling reasons, and in particular as a result of legislative action by either Contracting State, it should become necessary to modify or supplement the arrangements provided in this Agreement in order to protect the interests of the two Contracting States as established in those arrangements, such modifications or additions shall be agreed on in a spirit of mutual trust and co-operation.

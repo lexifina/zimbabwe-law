@@ -1,0 +1,4 @@
+# Article 32
+1. In the event of disagreement between the Contracting States with respect to the interpretation of the provisions of this Agreement, the provisions of any legislation enacted under Article 2 or any matter referred to them in terms of sub-article 5 of Article 4, such disagreement shall be referred to an Arbitrator or Board of Arbitrators appointed by the Contracting States. The decision of such Arbitrator or Board of Arbitrators shall be binding on the Contracting States.
+2. In the event of a disagreement arising between the Contracting States over any other question or matter arising from this Agreement, such disagreement may, if the two States agree, be referred to an Arbitrator or Board of Arbitrators appointed by the Contacting States. The decision of such Arbitrator or Board of Arbitrators shall be binding on the Contracting States.
+3. The costs of any arbitration under this Article shall be borne equally by the two States.
