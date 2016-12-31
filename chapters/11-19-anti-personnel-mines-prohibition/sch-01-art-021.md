@@ -1,0 +1,2 @@
+# Article 21 — Depositary
+The Secretary-General of the United Nations is hereby designated as the Depositary of this Convention.
