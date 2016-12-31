@@ -1,0 +1,2 @@
+# Long title
+AN ACT to enable the President to provide by regulation for the control of the distribution, disposal, purchase and sale, and the wholesale and retail prices, of any manufactured or unmanufactured commodity or of any animal or poultry specified by the President by order or of any class of any such commodity, animal or poultry, for the control of imports into and exports from Zimbabwe; and for other purposes incidental and supplementary to the foregoing.
