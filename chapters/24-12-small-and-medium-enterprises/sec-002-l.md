@@ -1,0 +1,3 @@
+# 2L. Limits on expenditure from Fund
+(1) Subject to subsection (2), the expenditure incurred by the Fund in any financial year shall not exceed the amounts specified in the budgets approved by the Minister for that financial year in terms of section 2K, and the expenditure on any purpose for which an amount has been budgeted in terms of section 2K shall not exceed the amount shown in the budget concerned for that purpose in terms of that section.'
+(2) The Board, with the approval of the Minister, may authorise any saving on any purpose for which an amount has been budgeted in terms of section 2K to be applied to meet any deficiency occurring on any other such purpose.

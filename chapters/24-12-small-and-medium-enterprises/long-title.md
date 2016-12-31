@@ -1,0 +1,2 @@
+# Long title
+AN ACT to promote and develop micro-, small and medium enterprises in Zimbabwe, whether operating in the formal or informal sector of the national economy, for sustainable development; to establish an MSME Advisory Council and to provide for its functions and powers; to provide for the formulation, establishment and implementation of schemes to assist MSMEs, to create a fund to help finance such schemes; and to provide for matters incidental to and connected with the foregoing.
