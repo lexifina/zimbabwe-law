@@ -1,0 +1,3 @@
+# Article 66 — Adoption and effect of amendment
+(1) If the Administrative Council shall so decide by a majority of two-thirds of its members, the proposed amendment shall be circulated to all Contracting States for ratification, acceptance or approval. Each amendment shall enter into force 30 days after dispatch by the depositary of this Convention of a notification to Contracting States that all Contracting States have ratified, accepted or approved the amendment.
+(2) No amendment shall affect the rights and obligations under this Convention of any Contracting State or of any of its Constituent subdivisions or agencies or of any national of such State arising out of consent to the jurisdiction of the Centre given before the date of entry into force of the amendment.

@@ -1,0 +1,2 @@
+# Article 22 — Immunities of parties, agents, counsel, witnesses and experts
+The provisions of Article 21 shall apply to persons appearing in proceedings under this Convention as parties, agents, counsel, advocates, witnesses or experts; provided, however, that subparagraph (b) thereof shall apply only in connection with their travel to and from, and their stay at, the place where the proceedings are held.

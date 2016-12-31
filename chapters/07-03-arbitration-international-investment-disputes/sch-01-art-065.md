@@ -1,0 +1,2 @@
+# Article 65 — Proposals for amendment of Convention
+Any Contracting State may propose amendment of this Convention. The text of a proposed amendment shall be communicated to the Secretary-General not less than 90 days prior to the meeting of the Administrative Council at which such amendment is to be considered and shall forthwith be transmitted by him to all the members of the Administrative Council.

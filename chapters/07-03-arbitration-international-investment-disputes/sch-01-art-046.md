@@ -1,0 +1,2 @@
+# Article 46 — Power of Tribunal to determine incidental or additional claims and counter-claims
+Except as the parties otherwise agree, the Tribunal shall, if requested by a party, determine any incidental or additional claims or counter-claims arising directly out of the subject-matter of the dispute provided that they are within the scope of the consent of the parties and are otherwise within the jurisdiction of the Centre.

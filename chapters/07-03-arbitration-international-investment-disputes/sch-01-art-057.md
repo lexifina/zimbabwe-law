@@ -1,0 +1,2 @@
+# Article 57 — Disqualification of conciliator or arbitrator
+A party may propose to a Commission or Tribunal the disqualification of any of its members on account of any fact indicating a manifest lack of the qualities required by paragraph (1) of Article 14. A party to arbitration proceedings may, in addition, propose the disqualification of an arbitrator on the ground that he was ineligible for appointment to the Tribunal under section 2 of Chapter IV.

@@ -1,0 +1,4 @@
+# Article 21 — Immunities of personnel of Centre
+The Chairman, the members of the Administrative Council, persons acting as conciliators or arbitrators or members of a Committee appointed pursuant to paragraph (3) of Article 52, and the officers and employees of the Secretariat—
+(a) shall enjoy immunity from legal process with respect to acts performed by them in the exercise of their functions, except when the Centre waives this immunity;
+(b) not being local nationals, shall enjoy the same immunities from immigration restrictions, alien registration requirements and national service obligations, the same facilities as regards exchange restrictions and the same treatment in respect of travelling facilities as are accorded by Contracting States to the representatives, officials and employees of comparable rank of other Contracting States.

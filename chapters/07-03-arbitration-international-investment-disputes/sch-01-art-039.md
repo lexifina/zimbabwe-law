@@ -1,0 +1,2 @@
+# Article 39 — Nationality of arbitrators
+The majority of the arbitrators shall be nationals of States other than the Contracting State party to the dispute and the Contracting State whose national is a party to the dispute; provided, however, that the foregoing provisions of this Article shall not apply if the sole arbitrator or each individual member of the Tribunal has been appointed by agreement of the parties.

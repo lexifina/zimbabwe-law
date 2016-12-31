@@ -1,0 +1,3 @@
+# Article 27 — Exclusion of diplomatic protection in respect of disputes submitted to Centre
+(1) No Contracting State shall give diplomatic protection, or bring an international claim, in respect of a dispute which one of its nationals and another Contracting State shall have consented to submit or shall have submitted to arbitration under this Convention, unless such other Contracting State shall have failed to abide by and comply with the award rendered in such dispute.
+(2) Diplomatic protection, for the purposes of paragraph (1), shall not include informal diplomatic exchanges for the sole purpose of facilitating a settlement of the dispute.

@@ -1,0 +1,2 @@
+# Article 17 — Contributions towards expenses of Centre
+If the expenditure of the Centre cannot be met out of charges for the use of its facilities, or out of other receipts, the excess shall be borne by Contracting States which are members of the Bank in proportion to their respective subscriptions to the capital stock of the Banli, and by Contracting States which are not members of the Bank in accordance with rules adopted by the Administrative Council.

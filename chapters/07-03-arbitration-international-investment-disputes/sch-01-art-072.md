@@ -1,0 +1,2 @@
+# Article 72 — Saving of obligations incurred prior to notice of exclusion or denunciation
+Notice by a Contracting State pursuant to Article 70 or 71 shall not affect the rights or obligations under this Convention of that State or of any of its constituent subdivisions or agencies or of any national of that State arising out of consent to the jurisdiction of the Centre given by one of them before such notice was received the depositary.

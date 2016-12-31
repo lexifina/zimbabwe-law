@@ -1,0 +1,2 @@
+# Article 33 — Procedure to be followed in conciliation proceedings
+Any conciliation proceedings shall be conducted in accordance with the provisions of this section and, except as the parties otherwise agree, in accordance with the Conciliation Rules in effect on the date on which parties consented to conciliation. If any question of procedure arises which is not covered by this action or the Conciliation Rules or any rules agreed by the parties, the Commission shall decide the question.

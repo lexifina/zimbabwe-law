@@ -1,0 +1,2 @@
+# Article 11 — Functions of Secretary-General
+The Secretary-General shall be the legal representative and the principal officer of the Centre and shall be responsible for its administration, including the appointment of staff, in accordance with the provisions of this Convention and the rules adopted by the Administrative Council. He shall perform the function of registrar and shall have the power to authenticate arbitral awards rendered pursuant to this Convention, and to certify copies thereof.

@@ -1,0 +1,3 @@
+# Article 14 — Qualifications for membership of Panels
+(1) Persons designated to serve on the Panels shall be persons of high moral character and recognized competence in the fields of law, commerce, industry or finance, who may be relied upon to exercise independent judgment. Competence in the field of law shall be of particular importance in the case of persons on the Panel of Arbitrators.
+(2) The Chairman, in designating persons to serve on the Panels, shall in addition pay due regard to the importance of assuring representation on the Panels of the principal legal systems of the world and of the main forms of economic activity.

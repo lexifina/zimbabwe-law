@@ -1,0 +1,2 @@
+# Article 5 — Constitution of Administrative Council
+The President of the Bank shall be ex officio Chairman of the Administrative Council (hereinafter called the Chairman) but shall have no vote. During his absence or inability to act and during any vacancy in the office of President of the Bank, the person for the time being acting as President shall act as Chairman of the Administrative Council.

@@ -1,0 +1,4 @@
+# Article 36 — Request for arbitration
+(1) Any Contracting State or any national of a Contracting State wishing to institute arbitration proceedings shall address a request to that effect in writing to the Secretary-General who shall send a copy of the request to the other party.
+(2) The request shall contain information concerning the issues in dispute, the identity of the parties and their consent to arbitration in accordance with the rules of procedure for the institution of conciliation and arbitration proceedings.
+(3) The Secretary-General shall register the request unless he finds, on the basis of the information contained in the request, that the dispute is manifestly outside the jurisdiction of the Centre. He shall forthwith notify the parties of registration or refusal to register.

@@ -1,0 +1,2 @@
+# Article 44 — Procedure to be followed in arbitration proceedings
+Any arbitration proceeding shall be conducted in accordance with the provisions of this section and, except as the parties otherwise agree, in accordance with the Arbitration Rules in effect on the date on which the parties consented to arbitration. If any question of procedure arises which is not covered by this section or the Arbitration Rules or any rules agreed by the parties, the Tribunal shall decide the question.

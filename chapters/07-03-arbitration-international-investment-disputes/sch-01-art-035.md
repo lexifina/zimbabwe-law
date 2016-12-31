@@ -1,0 +1,2 @@
+# Article 35 — Admissions, etc., made in conciliation proceedings not to be evidence in other proceedings
+Except as the parties to the dispute shall otherwise agree, neither party to a conciliation proceeding shall be entitled in any other proceeding, whether before arbitrators or in a court of law or otherwise, to invoke or rely on any views expressed or statements or admissions or offers of settlement made by the other party in the conciliation proceedings, or the report or any recommendations made by the Commission.

@@ -1,0 +1,2 @@
+# Article 73 — Deposit of instruments of ratification, acceptance or approval
+Instruments of ratification, acceptance or approval of this Convention and of amendments thereto shall be deposited with the Bank which shall act as the depositary of this Convention. The depositary shall transmit certified copies of this Convention to States members of the Bank and to any other State invited to sign the Convention.
