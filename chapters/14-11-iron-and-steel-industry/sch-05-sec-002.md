@@ -1,0 +1,7 @@
+# 2. Clause 4 of the Main Agreement
+Clause 4 of the Main Agreement shall be deleted and the following substituted therefor:
+"4. Further Working Capital of RISCO
+(a) SRG undertakes that if required by RISCO so to do during the period ending the 31st December, 1964, it shall guarantee the repayment of, and payment of interest upon, any advances for further working capital made to RISCO by Bankers within the Federation of Rhodesia and Nyasaland in a sum, however, not to exceed ONE MILLION POUNDS (£1 000 000. 0. 0.) in the aggregate at any time (the amount from time to time thus guaranteed by SRG—as distinct from the amount advanced by the said Bankers from time to time to RISCO, together with interest thereon—is herein referred to as "the guaranteed amount"). And in consideration therefor RISCO shall pay SRG in each and every year during the currency of the aforesaid guarantee a fee calculated at the rate of ONE-QUARTER PER CENTUM (¼%) per annum calculated on the guaranteed amount from time to time, such fee to be—
+(i) payable half-yearly in arrear on the 30th June and 31st December in each and every year; and
+(ii) certified by RISCO's Auditors.
+(b) Up to and including 31st December, 1962, RISCO shall at any time and from time to time be entitled to pass and register Notarial Bonds over its movable property in order to secure short term loans required by RISCO for the purposes of its business, such short term loans, however, not to exceed THREE MILLION POUNDS (£3 000 000. 0. 0.) in the aggregate at any time without the express written consent of SRG."
