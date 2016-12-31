@@ -1,0 +1,2 @@
+# Long title
+AN ACT to make other provision for the payment of pensions and allowances and the grant of other benefits to certain persons who, while rendering military service in His Majesty's Forces during certain wars, were disabled in consequence thereof, and to the widows and dependants of persons who were killed or died from wounds or injury received or disease or illness contracted while upon or in consequence of such military service; and to provide for certain other matters connected therewith.
