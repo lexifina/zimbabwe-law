@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for an increase in certain pensions and allowances payable by the State; to provide that certain children's pensions or allowances shall be payable until the children attain the age of nineteen years or marry, whichever is the earlier; to provide for the payment of an additional benefit to the widows or children of deceased pensioners; to provide for an increase in the pensions payable to former judges of the High Court or Water Court or the widows of such former judges; and to provide for matters connected with or incidental to the foregoing.
