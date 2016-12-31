@@ -1,0 +1,2 @@
+# Long title
+AN ACT to suppress the abuse of the financial system and enable the unlawful proceeds of all serious crime and terrorist acts to be identified, traced, frozen, seized and eventually confiscated; to repeal the Serious Offences (Confiscation of Profits) Act; to amend the Criminal Matters (Mutual Assistance) Act, the Bank Use Promotion and Suppression of Money Laundering Act, the Building Societies Act and the Asset Management Act; and to provide for matters connected therewith or incidental thereto.
