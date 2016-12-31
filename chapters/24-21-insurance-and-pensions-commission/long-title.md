@@ -1,0 +1,2 @@
+# Long title
+AN ACT to establish the Insurance and Pensions Commission to supervise, regulate, develop and administer the business and operation of insurance companies and pension funds; to establish a Board of the Commission; to provide for the Commission's functions, powers and management; to provide for the funds of the Commission; to amend the Insurance Act and the Pension and Provident Funds Act; and to provide for matters connected with or incidental to the foregoing.
