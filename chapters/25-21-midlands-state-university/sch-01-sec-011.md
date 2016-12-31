@@ -1,0 +1,2 @@
+# 11. Evaluation of performance of dean
+The performance of every dean shall be evaluated annually by a committee appointed by the Vice-Chancellor and consisting of senior academic staff and administrative staff.
