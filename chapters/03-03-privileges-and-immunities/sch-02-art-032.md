@@ -1,0 +1,3 @@
+# Article 32 — Exemption from taxation of consular premises
+1. Consular premises and the residence of the career head of the consular post of which the sending State or any person acting on its behalf is the owner or lessee shall be exempt from all national, regional or municipal dues and taxes whatsoever, other than such as represent payment for specific services rendered.
+2. The exemption from taxation referred to in paragraph 1 of this Article shall not apply to such dues and taxes if, under the law of the receiving State, they are payable by the person who contracted with the sending State or with the person acting on its behalf.
