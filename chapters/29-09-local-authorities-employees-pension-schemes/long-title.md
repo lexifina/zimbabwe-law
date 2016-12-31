@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for one or more pension schemes for employees of local authorities or of the Local Authorities Pension Fund and the dependants of such employees; to provide for the continued operation of the Local Authorities Pension Fund and the establishment and powers of a Management Committee to manage such Fund; to establish a Board of Trustees and to confer functions and impose duties on such Board; and to provide for matters connected with or incidental to the foregoing.
