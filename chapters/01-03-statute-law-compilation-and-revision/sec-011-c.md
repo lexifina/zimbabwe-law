@@ -1,0 +1,3 @@
+# 11C. Publication of revision notices
+(1) The Law Reviser may publish a statutory instrument specifying the additions, alterations, omissions and corrections which are required to be made to any statute in order to render it in a revised, consistent and up-to-date form.
+(2) Upon publication of a notice in terms of subsection (1), the additions, alterations, omissions and corrections specified in the notice shall be deemed to have been made to the statute concerned in all respects as if the statute had been published in revised form in terms of section eleven B and its publication duly notified in terms of that section.
