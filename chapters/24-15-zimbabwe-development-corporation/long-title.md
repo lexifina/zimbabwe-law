@@ -1,0 +1,2 @@
+# Long title
+AN ACT to establish the Zimbabwe Development Corporation; to confer functions and powers on such Corporation to monitor, co-ordinate and guide the activities of the parastatal sector, and to direct, guide and approve the capital investment of various subsidiaries and to provide for the transfer of the whole or part of the financial interest in those subsidiaries to such Corporation; and to provide for other matters incidental to or connected with the foregoing.
