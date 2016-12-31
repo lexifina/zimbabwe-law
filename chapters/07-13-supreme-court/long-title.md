@@ -1,0 +1,2 @@
+# Long title
+AN ACT to make provision for the jurisdiction, powers, practice and procedure of the Supreme Court of Zimbabwe and for the making of rules and regulations in connection therewith; to make provision for appeals from decisions of courts and tribunals in Zimbabwe; to confer powers of review on the Supreme Court of Zimbabwe; and to provide for matters incidental to or connected with the foregoing
