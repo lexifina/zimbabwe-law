@@ -1,0 +1,6 @@
+# Article 5 — Criminalization
+1. Each State Party shall adopt such legislative and other measures as may be necessary to establish as criminal offences the conduct set forth in article 3 of this Protocol, when committed intentionally.
+2. Each State Party shall also adopt such legislative and other measures as may be necessary to establish as criminal offences:
+(a) subject to the basic concepts of its legal system, attempting to commit an offence established in accordance with paragraph 1 of this article; and
+(b) participating as an accomplice in an offence established in accordance with paragraph 1 of this article; and
+(c) organizing or directing other persons to commit an offence established in accordance with paragraph 1 of this article.
