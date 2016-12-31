@@ -1,0 +1,3 @@
+# 14H. Forfeiture on acquittal or withdrawal of charge
+At the conclusion of any proceedings in connection with a dangerous drugs crime, resulting in the accused being acquitted or the charge against him being withdrawn or otherwise dismissed, the court shall order that any drug, other than cannabis, which was seized in connection with the proceedings, shall be forfeited to the State, and sections fourteen F and fourteen G shall apply, mutatis mutandis, in relation to the drug:
+Provided that, if the drug is further required as an exhibit at a trial, this section shall not apply in relation to the drug.
