@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the establishment of the National AIDS Council of Zimbabwe and to provide for its structure, functions and powers; to provide for measures to combat the spread of the Human Immuno-Deficiency Virus and the Acquired Immune-Deficiency Syndrome and the promotion, co-ordination and implementation of programmes and measures to limit or prevent their spread; and to provide for matters connected with or incidental to the foregoing.
