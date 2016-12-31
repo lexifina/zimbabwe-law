@@ -1,0 +1,2 @@
+# Long title
+AN ACT to promote the use and suppress the abuse of the banking system; to enable the unlawful proceeds of all serious crime including drug trafficking to be identified, traced, frozen, seized and eventually confiscated; to establish a Bank Use Promotion and Suppression of Money Laundering Unit; to require financial institutions and cash dealers to take prudential measures to help combat money laundering; and to provide for matters connected with or incidental to the foregoing.
