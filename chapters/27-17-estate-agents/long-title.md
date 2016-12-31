@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the functions and powers of the Estate Agents Council; to provide for the registration of estate agents and the regulation of the practice of estate agents in Zimbabwe; to provide for the operation of the Estate Agents Compensation Fund; to regulate the keeping of money held by estate agents on behalf of other persons; to repeal the Estate Agents Act; and to provide for matters connected with or incidental to the foregoing.
