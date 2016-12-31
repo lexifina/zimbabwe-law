@@ -1,0 +1,4 @@
+# 2. Terms and conditions of service of commissioners
+(1) Subject to this Part, a commissioner, other than the chairperson and deputy chairperson, shall hold office for such period, not exceeding three years, from the date of appointment, and upon the expiry of his or her term of office he or she shall be eligible for re-appointment as a commissioner.
+(2) On the expiry of the period for which a commissioner has been appointed in terms of subparagraph (1), he or she shall continue to hold office for a period not exceeding six months, until he or she has been re -appointed or his or her successor has been appointed.
+(3) Subject to this Schedule, a commissioner, other than the chairperson and deputy chairperson, shall hold office on such terms and conditions as the President may fix for commissioners generally.

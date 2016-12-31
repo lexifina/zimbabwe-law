@@ -1,0 +1,2 @@
+# 10. Validity of decisions and acts of Commission and committees
+No decision or act of the Commission or committee and no act that is authorised by the Commission or committee shall be invalid solely because there was a vacancy in the membership of the Commission or the committee or because a disqualified person purported to act as a commissioner or member of the committee, as the case may be, at the time the decision was taken or the act was done or authorised.
