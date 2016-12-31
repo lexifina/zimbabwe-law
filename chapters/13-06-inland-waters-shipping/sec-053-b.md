@@ -1,0 +1,3 @@
+# 53B. Power of police to stop and search vessel
+(1) Where a police officer has reason to suspect that an offence has been committed by any person on board a vessel on inland waters, it shall be lawful for him to stop, go on board and search such vessel without warrant and to seize any thing which he has reasonable grounds for believing will afford evidence as to the commission of an offence under any law.
+(2) Any person who, when called upon to stop a vessel under his control in terms of subsection (1), fails to comply immediately with such request shall be guilty of an offence and liable to a fine not exceeding level six or to imprisonment for a period not exceeding one year or to both such fine and such imprisonment.
