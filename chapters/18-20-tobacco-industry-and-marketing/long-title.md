@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the control and regulation of the tobacco industry in Zimbabwe, the promotion of the export of tobacco from Zimbabwe and the imposition of a levy on tobacco grown or sold in Zimbabwe; to control the use of agricultural remedies on tobacco and tobacco plants or lands; to provide for the establishment of the Tobacco Industry and Marketing Board and to prescribe its functions and powers; and to provide for matters incidental to or connected with the foregoing.
