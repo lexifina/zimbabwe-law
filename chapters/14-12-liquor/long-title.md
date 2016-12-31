@@ -1,0 +1,2 @@
+# Long title
+AN ACT to establish a Liquor Licensing Board and to confer powers and functions on such Board and various officers in relation to licences and permits to sell liquor; to provide for the control of the sale and supply of liquor; to authorize the sale of refreshments and other articles; to regulate the conduct of licensed premises; to provide for restrictions on the recovery of debts related to the supply of liquor; and to provide for matters connected with or incidental to the foregoing.
