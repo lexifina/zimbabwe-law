@@ -1,0 +1,2 @@
+# Long title
+AN ACT to establish the Research Council of Zimbabwe and to confer on the Council functions and powers relating to the promotion, direction, supervision and co-ordination of research; to provide for the establishment of research councils and research institutes and for the control of such research councils and research institutes by the Council; to provide for the control of research conducted by bodies or persons in terms of any Act; to provide for the registration of foreign researchers; and to provide for matters connected with or incidental to the foregoing.
