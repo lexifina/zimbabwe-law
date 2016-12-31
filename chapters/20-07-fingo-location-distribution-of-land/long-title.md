@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the extinguishment of certain rights to land in the Fingo Location; to declare that certain persons are entitled to the award of land in the said Location; to provide for the appointment of a commission to determine which persons are entitled to such award; for the survey of such land; for the award of the land so surveyed and the grant of title thereto; for the grant of usufructs; for the control and use of commonage in the said Location and other matters connected with the foregoing.
