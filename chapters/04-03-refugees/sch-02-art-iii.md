@@ -1,0 +1,3 @@
+# Article III — Prohibition of subversive activities
+1. Every refugee has duties to the country in which he finds himself, which require in particular that he conforms with its laws and regulations as well as with measures taken for the maintenance of public order. He shall also abstain from any subversive activities against any Member State of the OAU.
+2. Signatory States undertake to prohibit refugees residing in their respective territories from attacking any State Member of the OAU, by any activity likely to cause tension between Member States, and in particular by use of arms, through the press, or by radio.

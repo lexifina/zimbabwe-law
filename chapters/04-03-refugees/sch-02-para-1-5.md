@@ -1,0 +1,12 @@
+# Travel document, para_1
+1. This document is valid for the following countries:_______________________________
+______________________________________________________________________________
+2. Document or documents on the basis of which the present document is issued:
+______________________________________________________________________________
+______________________________________________________________________________
+Issued at ______________________________________
+Date ___________________________________________
+Signature and stamp of authority issuing the document:
+____________________________________________
+Fee paid:
+(This document contains _______pages, exclusive of cover.)
