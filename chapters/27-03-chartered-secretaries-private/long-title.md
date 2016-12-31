@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the establishment and incorporation of the Institute of Chartered Secretaries and Administrators in Zimbabwe and to define its objects and powers; to provide for the registration of Chartered Secretaries; to prescribe the classes of membership of that Institute and the qualifications therefor and to define the rights, privileges and obligations of members; to provide for the establishment of a Council of that Institute and to prescribe its functions and powers; and to provide for matters incidental to the foregoing.
