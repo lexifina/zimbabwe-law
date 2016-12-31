@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the granting of legal aid to indigent persons; to provide for the establishment and functions of a Legal Aid Directorate and a Legal Aid Fund; to provide for the imposition of levies on legal practitioners for the benefit of the Legal Aid Fund; to repeal the Legal Assistance and Representation Act [Chapter 9:13]; to amend section 87 of the Legal Practitioners Act [Chapter 27:07]; and to provide for matters connected with or incidental to the foregoing.
