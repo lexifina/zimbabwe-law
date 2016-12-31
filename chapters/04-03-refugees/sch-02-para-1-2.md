@@ -1,0 +1,4 @@
+# Travel document, para_1
+1. The renewal or extension of the validity of the document is a matter for the authority which issued it, so long as the holder has not established lawful residence in another territory and resides lawfully in the territory of the said authority. The issue of a new document is, under the same conditions, a matter for the authority which issued the former document.
+2. Diplomatic or consular authorities, specially authorized for the purpose, shall be empowered to extend, for a period not exceeding six months, the validity of travel documents issued by their Governments.
+3. The Contracting States shall give sympathetic consideration to renewing or extending the validity of travel documents or issuing new documents to refugees no longer lawfully resident in their territory who are unable to obtain a travel document from the country of their lawful residence.
