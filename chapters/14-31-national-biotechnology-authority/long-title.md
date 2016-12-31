@@ -1,0 +1,2 @@
+# Long title
+AN ACT to establish the National Biotechnology Authority whose function shall be to support and manage biotechnology research, development and application; to provide for the constitution of a board of the Authority; to provide for the establishment of the National Biotechnology Fund for the development of the products of biotechnology; to provide for the fixing of standards of quality and other matters relating to products of biotechnology produced in Zimbabwe; and to provide for matters connected with or incidental to the foregoing.
