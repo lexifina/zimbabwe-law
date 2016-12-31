@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the appointment of village heads, headmen and chiefs; to provide for the establishment of a Council of Chiefs and village, ward and provincial assemblies and to define their functions; to provide for the issue of village registration certificates and settlement permits; to repeal the Chiefs and Headmen Act; to amend the Criminal Procedure and Evidence Act, the Communal Land Act and the Rural District Councils Act; and to provide for matters incidental to or connected with the foregoing.
