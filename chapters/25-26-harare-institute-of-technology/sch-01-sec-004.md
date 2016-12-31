@@ -1,0 +1,2 @@
+# 4. Casual vacancies in Institute Board
+Any casual vacancy occurring among the appointed or elected members of the Institute Board shall be filled as soon as possible by the person or body which appointed or elected the member whose place has become vacant, and the person so appointed or elected shall hold office for the remainder of the period for which the person whose place he or she fills was appointed or elected.
