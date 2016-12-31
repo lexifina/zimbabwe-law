@@ -1,0 +1,11 @@
+# Schedule (Section 15 (2))
+Powers of National Arts Council
+1. With the approval of the Minister, the Minister responsible for finance and the Public Service Commission, to employ staff on such terms and conditions as it considers fit and to suspend or dismiss staff.
+2. To provide, subject to the approval of the Minister, for employees of the National Arts Council or their dependants, by means of insurance with an insurer registered in terms of the law relating to insurance business or a pension or provident fund or otherwise, pecuniary benefits upon leave, retirement, death or termination of service or in the event of distress, sickness or injury and to insure the members of the Board against injury or death.
+3. With the approval of the Minister and the Minister responsible for finance, to borrow or otherwise raise money for carrying out the functions of the National Arts Council in such manner and upon such terms and conditions as the Board may think fit and, in particular, by the issue of debentures or debenture stock or stock certificates, perpetual or otherwise.
+4. To purchase or otherwise acquire any property, movable or immovable, and to take, accept and hold any such property which may become vested in it by virtue of any such purchase or by any exchange, hire, donation, gift, grant, lease, testamentary disposition or otherwise.
+5. To enter into contracts in connection with the exercise of its functions or the performance of its duties and to modify or rescind such contracts.
+6. To sell, exchange, lease, donate, dispose of, turn to account or otherwise deal with any of its assets in such manner as it thinks fit.
+7. To make grants-in-aid or provide any other form of assistance which it considers appropriate to any registered arts organization engaged in or concerned with the practice or teaching of the arts or their presentation, performance, execution and exhibition to the public.
+8. With the approval of the Minister and the Minister responsible for finance, to invest any funds of the National Arts Council not immediately required for other purposes.
+9. To do all such things as may be necessary, conducive or incidental to the performance of the functions imposed on the National Arts Council by or under the provisions of this Act.
