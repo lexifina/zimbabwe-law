@@ -1,0 +1,3 @@
+# 8. Client education and financial literacy
+(1) Microfinance institutions must adequately inform clients and potential clients of any information additional to that referred to in paragraph 3 that will enable them to make informed choices and decisions concerning the range of credit facilities or options available to them, whether or not such facilities or options are offered by the microfinancier concerned.
+(2) Every corporate microfinancier shall have at least one credit control advisor to give credit control advice to clients or potential clients where needed, and such advisor must not also be involved in any way with offering credit facilities or loans to clients or potential clients.
