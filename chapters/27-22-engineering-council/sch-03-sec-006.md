@@ -1,0 +1,3 @@
+# 6. Minutes of proceedings of Council and committees
+(1) The Council shall cause minutes of all proceedings and decisions taken at all meetings of the Council and of its committees to be entered in books kept for the purpose.
+(2) Any minutes referred to in subparagraph (1) which purport to be signed by the chairperson of the meeting to which the minutes relate or by the chairperson of the next following meeting of the Council or of the committee concerned, as the case may be, shall be accepted for all purposes as prima facie evidence of the proceedings of and decisions taken at the meeting concerned.
