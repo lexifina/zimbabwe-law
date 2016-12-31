@@ -1,0 +1,9 @@
+# 68EE. Commissioner may require registered operators to become registered users
+(1) The Commissioner may, by notice in writing to any registered operator, require such taxpayer to become a registered user.
+(2) On receiving a notice the registered operator concerned shall make an application in terms of section 68E to become a registered user.
+(3) A registered operator upon whom the Commissioner has served a notice in terms of subsection (1) and who fails without just cause to comply with the notice within the first seven days of the period of one hundred and eighty-one days referred to in paragraph (a) below, shall—
+(a) be liable for a civil penalty of thirty United States dollars (or the maximum monetary figure specified from time to time for level four, whichever is the lesser amount) for each day the registered operator remains in default, not exceeding a period of one hundred and eighty-one days:
+Provided that the Commissioner shall have power to waive the payment or refund the whole or part of any penalty prescribed under this paragraph if he or she is satisfied that the contravention was not wilful, or not due to the want of reasonable care; and
+(b) if the registered operator continues to be in default after the period specified in paragraph (a), be guilty of an offence and liable on conviction to a fine not exceeding level ten or to imprisonment for a period not exceeding six months or to both such fine and such imprisonment.
+(4) A civil penalty order that becomes payable by the infringer shall constitute a debt due by the infringer to the Zimbabwe Revenue Authority and shall. at any time after it becomes due, be recoverable in a court of competent jurisdiction by proceedings in the name of the Authority.
+(5) The amount of a civil penalty shall be paid into and form part of the funds of the Zimbabwe Revenue Authority.

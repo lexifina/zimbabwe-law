@@ -1,0 +1,12 @@
+# 12C. Collection of tax on exportation of unbeneficiated hides, determination of value thereof
+(1) In this section, "unbeneficiated hide" means any raw or untanned animal hide, but does not include crocodile skin, goat or sheep skin or any hide, skin or hair that is or forms part of a trophy as defined by or under the Parks and Wild Life Act.
+(2) Notwithstanding section 10(1), tax at the rate of seventy-five cents per kilogram of unbeneficiated hides shall be levied on a supplier of such raw hides for export from Zimbabwe or fifteen per centum of the export consignment of the hides in question, whichever figure results in a higher tax yield.
+(3) For the purposes of this Act unbeneficiated hides shall be deemed to be exported from Zimbabwe on the date on which the unbeneficiated hides are, in terms of section 60 of the Customs Act, deemed to be exported.
+(4) For the purposes of this Act the value to be placed on the exportation of unbeneficiated hides from Zimbabwe shall be deemed to be—
+(a) the highest price which the hides in question fetched in the country to which they are to be exported for beneficiation in the period of six months before the date of exportation, as notified from time to time by the Authority by notice in the Gazette:
+Provided that if no such notice was published within the period of six months before the date of exportation, reference may be made to the last such published notice; or
+(b) the value as reflected on the bill of entry or other document required in terms of section 54 of the Customs and Excise Act to be delivered to an officer under that Act;
+whichever is the higher value.
+(5) Subject to section 6(1)(b), and this section, any provision of the Customs Act relating to the exportation, transit and clearance of any goods and the payment and recovery of duty shall apply, with such changes as may be necessary, as if enacted in terms of this Act, whether or not the said provisions apply for the purposes of any duty levied in terms of the Customs Act.
+(6) Notwithstanding this section, the Minister is hereby authorised by notice in a statutory instrument to prescribe a maximum quota of unbeneficiated hides by weight at or below which no tax in terms of this section shall be chargeable:
+Provided that the statutory instrument in question shall be laid before the National Assembly and not come into force until the lapse of fourteen sitting days after they are so laid, unless the House has earlier passed a resolution annulling the statutory instrument.
