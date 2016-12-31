@@ -1,0 +1,6 @@
+# 1. Further amendment of Clause 4 of the Main Agreement.
+The caption to Clause 4 of the Main Agreement, namely "Further working Capital of RISCO", together with Clause 4 (a) of the Main Agreement, as amended by Clause 2 of the First Amending Agreement, are hereby deleted and the following substituted:
+"4. Borrowings by RISCO
+(a) SRG undertakes that if required by RISCO so to do during the period ending the 31st December, 1964, it shall guarantee the repayment of, and payment of interest upon, any advances for the purposes of RISCO's business made to RISCO by Bankers within the Federation of Rhodesia and Nyasaland, in a sum, however, not to exceed ONE MILLION POUNDS (£1 000 000. 0. 0.) in the aggregate at any time (the amount from time to time thus guaranteed by SRG—as distinct from the amount advanced by the said Bankers from time to time to RISCO, together with interest thereon—is herein referred to as "the guaranteed amount"). And in consideration therefor RISCO shall pay SRG in each and every year during the currency of the aforesaid guarantee a fee calculated at the rate of ONE-QUARTER PER CENTUM (¼%) per annum calculated on the guaranteed amount from time to time, such fee to be—
+(i) payable half-yearly in arrear on the 30th June and the 31st December in each and every year; and
+(ii) certified by RISCO's Auditors.".
