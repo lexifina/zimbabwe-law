@@ -1,0 +1,4 @@
+# 13. Reports of Committees established under paragraphs 11
+(1) Where a committee established in terms of paragraph II has prepared a report in respect of any matter mentioned in paragraph 12, the committee shall forward the report to the Board.
+(2) The Board shall, after consideration of a report referred to in subsection (1), forward it to the Minister and may attach such statement thereto indicating whether or not it accepts the report, and making such recommendations in regard thereto, as it deems fit:
+Provided that the chairman of the Board may, if he thinks fit, circulate any report referred to in subsection (1), together with any proposed statement or recommendation, to each member of the Board and, unless any member objects thereto, may thereafter forward the report, with any statement or recommendation, in terms of this subsection on behalf of the Board.
