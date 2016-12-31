@@ -1,0 +1,2 @@
+# hcontainer_1
+AN ACT to constitute a corporation the object of which shall be to promote the establishment of new industries and industrial undertakings and the development of existing industries and industrial undertakings; to provide for contributions by certain members of the staff of the corporation to the Consolidated Revenue Fund for the purpose of pensions and other benefits; and to provide for other matters incidental to the foregoing.
