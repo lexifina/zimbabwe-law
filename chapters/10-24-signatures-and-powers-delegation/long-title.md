@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the delegation to Vice-Presidents, Ministers or officers in the Public Service of the power to sign, or to sign and affix the Public Seal of Zimbabwe to, certain warrants, permits, documents and other instruments; for the delegation of powers and duties by Vice-Presidents and Ministers to officers in the Public Service; and for purposes connected with the foregoing.
