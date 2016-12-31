@@ -1,0 +1,3 @@
+# 6. Special provisions to secure rights to proceeds
+(1) If a security interest in an asset is perfected, a security interest in any proceeds of that asset is perfected without any further action by the debtor or the secured creditor if the proceeds are in the form of money, receivables, negotiable instruments or rights to payment of funds credited to a deposit account.
+(2) If a security interest in an asset is perfected, a security interest in any type of proceeds of that asset other than the types of proceeds referred to in subparagraph (1) is perfected for ten working days after the proceeds arise or thereafter if, before the expiry of the ten working days, the security interest in the proceeds is perfected by registration in the Collateral Registry.

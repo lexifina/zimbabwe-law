@@ -1,0 +1,6 @@
+# 33. Right of higher-ranking secured creditor to take over enforcement
+(1) Notwithstanding commencement of enforcement by another secured creditor or a nonconsensual creditor, a secured creditor whose security interest has priority over that of the enforcing secured creditor or non-consensual creditor is entitled to take over the enforcement process at any time before the asset is sold or otherwise disposed of, or acquired by the secured creditor or until the conclusion of an agreement by the secured creditor for that purpose.
+(2) The right of the higher-ranking secured creditor to take over the enforcement process includes the right to enforce by any method available to a secured creditor under this Act.
+(3) Before commencement of enforcement, a non-consensual creditor must notify any secured creditor that registered a notice against the debtor with respect to the collateral against which enforcement is sought.
+(4) The secured creditor may within five working days after receiving the notification inform the non-consensual creditor of his or her intention to take over enforcement.
+(5) The non-consensual creditor may not take any enforcement action before the expiration of the time period referred to in subparagraph (4).

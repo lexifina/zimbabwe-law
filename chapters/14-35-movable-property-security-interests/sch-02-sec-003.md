@@ -1,0 +1,3 @@
+# 3. Security interests infungibles
+(1) A security interest in a fungible asset continues after it is commingled with other fungibles of the same kind, and is limited to the value of the collateral immediately before commingling.
+(2) Where fungibles are commingled with other fungibles of the same kind, and two or more secured creditors had separate security interests in those fungibles before commingling, the secured creditors are entitled to share in the commingled fungibles according to the ratio that the obligation secured by each security interest bears to the sum of the obligations secured by all security interests.
