@@ -1,0 +1,3 @@
+# 31A. Exemption from liability
+No liability shall attach to the Council, any committee of the Council or a safety board, or to any member or employee of the Council, a committee of the Council or a safety board, in respect of loss or damage sustained by any person as a result of the bona fide exercise or performance by the Council, committee, safety board, member or employee concerned of any function conferred or imposed upon it or him, as the case may be, by or under this Act:
+Provided that this section shall not be construed so as to prevent any person from recovering damages or compensation for any loss or damage sustained by him which was caused by negligence or breach of contract.
