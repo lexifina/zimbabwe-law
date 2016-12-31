@@ -1,0 +1,28 @@
+# Schedule (Section 6)
+Powers of Authority
+1. With the approval of the Minister and the appropriate Minister, to construct, establish, acquire, maintain and operate dams, reservoirs, canals, distribution works and hydro-electric power stations in any area on such terms and conditions as may be approved by such Ministers.
+2. With the approval of the Minister and the Minister responsible for finance, to raise loans or borrow moneys in such amounts, for such purposes and under such conditions as may be approved by such Ministers.
+3. To recommend to the appropriate Minister that any property relating to water be acquired or expropriated for development or utilization in the national interest or for the benefit of the inhabitants generally in the area concerned.
+4. To purchase, take on lease or otherwise acquire and hold property and interests in or rights over land, rights to the use of water and any other rights which may be necessary for the efficient exercise of the powers specified in this Schedule.
+5. To enter into such contracts as the Board considers to be necessary for the exercise of the powers specified in this Schedule.
+6. To construct, purchase, take on lease or in exchange or otherwise acquire premises for occupation by employees of the Authority.
+7. To purchase land for the construction of houses for occupation by employees of the Authority.
+8. To sell or lease premises for residential purposes to employees of the Authority.
+9. To guarantee loans made to employees of the Authority or their spouses for the purchase of premises for residential purposes, the construction of dwellings and the improvement of dwellings or land which is the property of employees of the Authority or their spouses.
+10. To provide security in respect of loans such as described in paragraph 9 by the deposit of securities in which the Authority is hereby authorized to invest such moneys as the Board may consider necessary for the purpose.
+11. To make loans, not exceeding two hundred thousand dollars in each case, to employees of the Authority for the purpose of purchasing vehicles, tools or other equipment to be used by those employees in carrying out their duties.
+12. To apply for, buy or otherwise acquire patents, licences, concessions or the like conferring an exclusive or non-exclusive or limited right to use information or a process which may seem to the Board capable of being used for the purposes of the Authority or the acquisition of which may seem to the Board calculated, directly or indirectly, to benefit the Authority, and to use, exercise, develop and grant licences in respect of or otherwise turn to account rights, information and processes so acquired.
+13. To sell, exchange, lease, mortgage, dispose of, turn to account or otherwise deal with assets of the Authority or any part thereof, which are not required for the purposes of the Authority, for such consideration as the Board may determine.
+14. To draw, make, accept, endorse, discount, execute and issue for the purpose of the business of the Authority promissory notes, bills of exchange, bills of lading, securities and other negotiable and transferable instruments.
+15. To enter into or renew, cancel or abandon arrangements with any Government or authority, local or otherwise, that appear conducive to the exercise of any of its functions and to obtain from such Government or authority rights, privileges and concessions that it thinks desirable to obtain and carry out, exercise and comply with the arrangements, rights, privileges and concessions.
+16. To employ, on such terms and conditions as the Board thinks fit, such persons as are necessary for conducting the Authority's affairs, and to suspend or discharge any such employees:
+Provided that the Board shall obtain the Minister's approval before appointing or promoting any person to a post of such class or grade as the Minister may designate for the purpose of this paragraph by notice in writing to the Board.
+17. With the approval of the Minister and the Minister responsible for finance, to pay such remuneration and allowances and grant such leave of absence and to make such gifts and bonuses and the like to its employees as the Board thinks fit.
+18. To provide pecuniary benefits for its employees on their retirement, resignation, discharge or other termination of service or in the event of their sickness or injury and for their dependants, and for that purpose to effect policies of insurance, establish pension or provident funds or make such other provision as may be necessary to secure for its employees and their dependants any or all of the pecuniary benefits to which this paragraph relates.
+19. To promote schemes for the purpose of improving the skill, knowledge or competence of its employees, and in that connection to provide or assist other persons in providing facilities for training, education and research.
+20. To promote, establish or acquire companies or other undertakings and, in connection with any such company or undertaking—
+(a) to manage it; and
+(b) to appoint any person to act on behalf of the Authority as a director or secretary thereof or in any other capacity in relation thereto.
+21. To associate with, participate in or enter into joint or other ventures with individuals, associations or other bodies or corporations in the promotion, supply, distribution or use of water as well as disposal of waste water.
+22. To insure against losses, damages, risks and liabilities the Authority may incur.
+23. Generally, to do all such things as are incidental or conducive to the exercise of the functions of the Authority or incidental to the powers specified in this Schedule.

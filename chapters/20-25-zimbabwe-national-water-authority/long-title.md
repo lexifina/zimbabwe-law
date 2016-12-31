@@ -1,0 +1,2 @@
+# Long title
+AN ACT to establish the Zimbabwe National Water Authority and to provide for its functions; to provide for the appointment and functions of a board of the Authority; to provide for the raising of charges for the provision of water and other services by the Authority; to provide for the funds of the Authority; to provide for the imposition and collection of a water levy; to repeal the Regional Water Authority Act; and to provide for matters connected with or incidental to the foregoing.
