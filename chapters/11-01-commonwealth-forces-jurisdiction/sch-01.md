@@ -1,0 +1,19 @@
+# Schedule (section 7 (2))
+Subpoena
+(issued in terms of section 7 of the Commonwealth Forces (Jurisdiction) Act )
+WHEREAS a______________________________________________________________________________
+will be held at_____________________________________________________________________________
+on the____________________________________________________________________________________
+for the purpose of__________________________________________________________________________
+__________________________________________________________________________________________
+I hereby summon and require you____________________________________________________________
+to attend as a witness at the above-mentioned place on the_______________________________________
+___________________________________at___________________________________ o'clock a.m./p.m.
+(and to bring with you ______________________________________________________________________
+___________________________________________________________________________________________)
+and so to attend until you have been excused from attendance.
+Failure to attend in accordance with this subpoena will constitute an offence punishable under the above-mentioned Act.
+_______________________________________
+(date)
+_______________________________________ (Signed)
+(name, rank and appointment)
