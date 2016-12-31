@@ -1,0 +1,3 @@
+# Article 35 — Recognition and enforcement
+(1) An arbitral award, irrespective of the country in which it was made, shall be recognised as binding and, upon application in writing to the High Court, shall be enforced subject to the provisions of this article and of article 36.
+(2) The party relying on an award or applying for its enforcement shall supply the duly authenticated original award or a duly certified copy thereof and the original arbitration agreement referred to in article 7 or a duly certified copy thereof. If the award or agreement is not made in the English language, the party shall supply a duly certified translation into the English language.
