@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the appointment, powers and duties of the Comptroller and Auditor-General and of his staff; to provide for the examination and audit of public accounts and the raising of surcharges; to make provision for the management and control of public moneys and State property and the protection and recovery thereof; to regulate and control the expenditures of certain statutory bodies and statutory funds and to permit the making of loans thereto; and for matters incidental to the foregoing.
