@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the establishment of a council to be known as the Agricultural Research Council; to provide that the functions and duties of that Council shall be to keep under review and to promote all aspects of agricultural research in Zimbabwe and in certain circumstances to carry out agricultural research; to confer powers on that Council and to make provision for the financial affairs thereof; and to provide for matters incidental to the foregoing.
