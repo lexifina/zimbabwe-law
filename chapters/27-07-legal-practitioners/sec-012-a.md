@@ -1,0 +1,3 @@
+# 12A. Pre-practice examinations and training
+(1) Subject to subsection (2), no registered legal practitioner, notary public or conveyancer shall practise as such directly or indirectly, by himself or in partnership with any other person, unless he has passed examinations and undergone practical training prescribed by the Council for Legal Education in rules made under section forty-nine.
+(2) No rules referred to in subsection (1), and no amendment of such rules, shall affect the right to practise of a registered legal practitioner, notary public or conveyancer who was entitled to practise as such before the date of commencement of the rules or amendment, as the case may be.
