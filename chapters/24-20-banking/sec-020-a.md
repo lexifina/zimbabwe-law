@@ -1,0 +1,26 @@
+# 20A. Responsibilities and conduct of directors and principal officers of banking institutions and controlling companies
+(1) Each director and principal officer of a banking institution or controlling company owes a fiduciary duty and a duty of care and skill to the institution or company and, in particular, owes a duty to—
+(a) act bona fide for the benefit of the institution or company and for the benefit of its depositors and shareholders; and
+(b) avoid any conflict between his or her personal interests and the interests of the institution or company and its depositors and shareholders; and
+(c) possess and maintain the knowledge and skill that may reasonably be expected of a person holding a similar appointment and carrying out similar functions as those that he or she carries out; and
+(d) exercise such care in the carrying out of his or her functions in relation to the institution or company as may reasonably be expected of a diligent person who holds the same appointment under similar circumstances, and who possesses both the knowledge and skill mentioned in paragraph (c) and any additional knowledge and skill that he or she may have.
+(2) Without derogation from subsection (1), the directors and principal officers of all banking institutions and controlling companies shall, in the performance of their functions as such, observe any written prudential standards issued from time to time by the Reserve Bank.
+(3) Except with the written approval of the Registrar, no director or principal officer of a banking institution or controlling company shall hold any executive position in another banking institution or controlling company.
+(4) A director of a banking institution or controlling company who fails, without just cause, to attend at least three-quarters of the meetings of the board of his or her institution or company that are convened during any period of a year shall be regarded as not having exercised the degree of diligence required of him or her by subsection (1)(d).
+(5) In addition to anything contained in section 318 of the Companies Act, where a banking institution or controlling company has been placed under curatorship or judicial management or has been wound up, and it is established that the business of the institution or company has been carried on without regard for the prudential norms and standards and other requirements provided for in this Act, or to good corporate governance principles generally—
+(a) every person who was a director or principal officer of the institution or company when its business was being carried on in that manner; and
+(b) every shareholder who was knowingly a party to the carrying on of the business of the institution or company in that manner;
+shall be jointly and severally liable with the institution or company for any loss or damage suffered by creditors, including depositors, of the institution or company:
+Provided that this subsection shall not apply to a director or officer who, on a balance of probabilities, is able to show that he or she—
+(a) was not responsible for the manner in which the business of the institution or company was carried on; and
+(b) complied with his or her duties under subsections (1) and (2).
+(6) The Registrar and the chief executive officer of the Deposit Protection Corporation may institute proceedings—
+(a) against a director, principal officer or shareholder of a banking institution or controlling company in respect of any liability incurred by that person under subsection (5); or
+(b) in terms of section 318 of the Companies Act against any director or principal officer of a banking institution or controlling company who was knowingly a party to the carrying on of the business of the institution or company in the manner envisaged in that section.
+(7) Any amount recovered as a result of proceedings instituted by the Registrar or the Deposit Protection Corporation as envisaged in subsection (5) or (6), shall be applied—
+(a) first to reimburse all expenses reasonably incurred by the Registrar or the Deposit Protection Corporation, as the case may be, in bringing the proceedings; and
+(b) thereafter to set off against any amount paid to depositors by the Deposit Protection Corporation or any governmental body, as part or full compensation for the losses suffered by depositors as a result of the banking institution concerned being unable to repay their deposits; and
+(c) thereafter for the pro rata repayment of the losses of creditors (not including any creditor who is a director or principal officer or principal shareholder of the banking institution or controlling company, or any other person who is an associate or close relative of any of the foregoing, against whom the Registrar or Deposit Protection Corporation has instituted proceedings under this section) of the banking institution or the controlling company concerned.
+(8) This section is additional to, and shall not be regarded as limiting—
+(a) the provisions of any other law concerning the duties of directors, officers and shareholders of banking institutions and controlling companies; or
+(b) the right of a creditor of a banking institution or controlling company to institute proceedings against the institution or company for the recovery of any loss or damage the creditor may have suffered.

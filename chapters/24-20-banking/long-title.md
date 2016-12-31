@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the registration, supervision and regulation of persons conducting banking business and financial activities in Zimbabwe; to establish a deposit protection scheme to protect depositors in the event of the insolvency of a contributory institution; to repeal the Banking Act; to amend various Acts; and to provide for matters connected with or incidental to the foregoing.
