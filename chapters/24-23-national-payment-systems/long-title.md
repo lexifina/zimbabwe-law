@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the recognition, operation, regulation and supervision of systems for the clearing of payment instructions between financial institutions, for the netting or other settlement of obligations arising from such clearing and the discharge of indebtedness arising from such netting or settlement; to make provision for the finality of payments and settlements made in accordance with such systems; and to provide for matters connected with or incidental to the foregoing.
