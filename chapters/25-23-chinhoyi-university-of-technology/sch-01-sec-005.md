@@ -1,0 +1,2 @@
+# 5. Resolutions by circulation among members of Council
+A resolution proposed by the Executive Committee of the Council, other than for the purpose of making a Statute, which is on its authority circulated by the Registrar to all members of the Council and which receives the written agreement of not less than two-thirds of such members shall, upon receipt of such agreement by the Registrar, have the same force and effect as a resolution passed at a meeting of the Council.
