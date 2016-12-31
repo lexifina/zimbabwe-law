@@ -1,0 +1,2 @@
+# 6. Build, Transfer and Operate (BTO)
+A contractual arrangement whereby the Government or a contracting authority contracts out a project to a counterparty to construct the facility on a turn key basis, assuming costs overruns, delays and other specified performance risks. Once the facility is commissioned satisfactorily, the counterparty is given the right to operate the project and collect user levies under an agreement. The title of the project always vests with the Government or the contracting authority in this arrangement.

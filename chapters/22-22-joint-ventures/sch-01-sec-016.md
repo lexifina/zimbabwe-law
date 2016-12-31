@@ -1,0 +1,2 @@
+# 16. Supply, Operate and Transfer
+A contractual arrangement whereby a counterparty supplies to the Government or a contracting authority the equipment and machinery for a project and undertakes to operate the project for a period and consideration specified in the agreement. During the operation of the project, the counterparty shall undertake to train employees of the Government or contracting authority to operate the project.

@@ -1,0 +1,2 @@
+# 5. Build, Own, Operate and Transfer (BOOT)
+A contractual arrangement whereby a counterparty is authorised to finance, construct, maintain and operate a project and whereby the project is to vest in the counterparty for a specific period. during the operation period, the counterparty will be permitted to charge user levies specified in the agreement, in order to recover the investment made in the project. The counterparty is liable to transfer the project to the Government or the contracting authority after the expiry of the specified period of operation.

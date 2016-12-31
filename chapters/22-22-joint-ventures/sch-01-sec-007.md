@@ -1,0 +1,2 @@
+# 7. Contract, Add and Operate (CAO)
+A contractual arrangement whereby the counterparty adds to an existing project which it rents from the Government or a contracting authority and operates the expanded project and collects user levies, to recover the investment over an agreed franchise period. There may or may not be a transfer arrangement with regard to the added facility provided by the counterparty.

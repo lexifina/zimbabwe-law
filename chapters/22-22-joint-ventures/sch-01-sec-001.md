@@ -1,0 +1,2 @@
+# 1. Build and Transfer (BT)
+A contractual arrangement whereby a counterparty undertakes the financing and construction of a given project and after its completion hands it over to the Government or a contracting authority. The Government or the contracting authority reimburses the total project investment, on the basis of an agreed schedule. This arrangement may be employed in the construction of any project, including critical facilities, which for security or strategic reasons must be operated directly by the contracting authority.

@@ -1,0 +1,2 @@
+# 13. Management Contract
+A contractual arrangement whereby the Government or a contracting authority entrusts the operation and management of a project to a person for the period specified in the agreement on payment of specified consideration. In such agreement, the Government or the contracting authority may charge the user levies and collect the same either itself or entrust the collection, for consideration, to any person who shall after collecting the user levies pay the same to the Government or the contracting authority.

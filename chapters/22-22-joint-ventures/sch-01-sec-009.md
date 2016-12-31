@@ -1,0 +1,2 @@
+# 9. Rehabilitate, Operate and Transfer (ROT)
+A contractual arrangement whereby any existing facility is handed over to a counterparty to refurbish, operate and collect user levies in the operation period to recover the investment and maintain for a franchise period, at the expiry of which the facility is turned over to the Government or a contracting authority. The term is also used to describe the purchase of an existing facility from abroad, and importing, refurbishing, erecting and consuming it within the host country.
