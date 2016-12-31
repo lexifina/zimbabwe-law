@@ -1,0 +1,6 @@
+# 4. *Further working capital of RISCO
+(a) SRG undertakes that if required by RISCO so to do during the period ending the 31st December, 1961, it shall guarantee the repayment of, and payment of interest upon, any advances for further working capital made to RISCO by Bankers within the Federation of Rhodesia and Nyasaland, in a sum however not to exceed £500 000 in the aggregate at any time excluding any accrued interest: PROVIDED ALWAYS that before calling upon SRG to discharge its undertaking so to guarantee RISCO shall have—
+(i) approached without success reputable banking sources within the Federation of Rhodesia and Nyasaland;
+(ii) offered its movable property as security in the course of such approaches.
+(b) SRG further and in addition undertakes with the remaining parties hereto that SRG will assist RISCO to finance any deficiencies in cash resources in the years 1958, 1959 and 1960 to the extent of £500 000 at any one time by the guarantee of short term loans or by other suitable means.
+*See clause 2 of the agreement in Schedule B which replaces clause 4 and also clause 1 of the agreement in Schedule C and clause 1 of the agreement in Schedule D which replace paragraph (a) of clause 4.

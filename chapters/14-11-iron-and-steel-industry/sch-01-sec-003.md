@@ -1,0 +1,12 @@
+# 3. Loan capital of RISCO
+(a) RISCO so soon as may be requisite for the purposes hereof shall create the First Debenture Stock and Second Debenture Stock short particulars of which are set out in Parts I and 2 of the First Schedule hereto and shall enter into such Trust Deeds Mortgage Bonds Notarial Bonds and other documents as may be necessary to constitute the same.
+(b) (i) ANGLO AMERICAN, BSA and TANG-ANYIKA CONCESSIONS (hereinafter in this Clause together referred to as "the Underwriters") shall six months subsequent to receipt of notice in writing such notice to be given not later than the 31st December, 1959, from RISCO calling upon them to do so procure subscriptions for (or that failing themselves subscribe) at par £2 750 000 in the aggregate of such Debenture Stock in the proportion of 950 by each of ANGLO AMERICAN and BSA and 850 by TANGANYIKA CONCESSIONS;
+(ii) when giving such notice RISCO shall state whether it requires the Stock to be subscribed to be paid for in full on issue or by instalments and if by instalments the amount of the instalments to be paid on issue;
+(iii) subsequent instalments (if the Stock is to be paid for by instalments) shall be paid as required by RISCO by six months' prior notice in writing in each case.
+(c) (i) RISCO shall on the 1st July, 1957, pay to each of the Underwriters a commitment commission at the rate of ¾% reckoned in the case of ANGLO AMERICAN and BSA upon £950 000 each and in the case of TANGANYIKA CONCESSIONS upon £850 000;
+(ii) each of the Underwriters shall have the right or option to subscribe at par for and to be allotted the number of Ordinary Shares in the capital of RISCO of a nominal value of £1 each set opposite its name as follows;
+ANGLO AMERICAN | 190 000
+BSA | 190 000
+TANGANYIKA CONCESSIONS | 170 000
+Such right or option shall be exercised by notice in writing given to RISCO on or before the 30th June, 1962. The purchase price of the shares thus subscribed for shall at the option of the Underwriters be payable either in cash or by the surrender to RISCO of First Debenture Stock at the par value thereof or by a combination of both.
+(d) Any notice to be given pursuant to this Clause shall be given by letter sent by airmail (or if there is no airmail service by ordinary post) to the registered address for the time being of the company to whom it is to be given and shall be deemed to have been given at the time when in the ordinary course of transmission by airmail (or ordinary post as the case may be) it would be delivered.

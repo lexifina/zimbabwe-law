@@ -1,0 +1,4 @@
+# The Second Schedule, hcontainer_1
+AN AGREEMENT made the ____ day of ________
+BETWEEN THE RHODESIAN IRON AND STEEL COMMISSION whose head office is at Redcliff Que Que Southern Rhodesia (hereinafter called "RISCOM") represented herein by CORNELIUS EWEN MACLEAN GREENFIELD in his capacity as Secretary to the Treasury of the Government of Southern Rhodesia he being duly authorized thereto of the first part THE RHODESIAN IRON AND STEEL COMPANY (PRIVATE) LIMITED whose registered office is at Salisbury Southern Rhodesia (hereinafter called "RISCO") represented herein by ________ he being duly authorized thereto of the second part THE GOVERNMENT OF THE COLONY OF SOUTHERN RHODESIA acting by GEOFFREY ELLMAN BROWN he being a Minister and as such a Member of that Government (hereinafter called "SRG") of the third part.
+NOW IT IS HEREBY AGREED AND DECLARED
