@@ -1,0 +1,2 @@
+# 84A. Registered person failing to comply with condition of registration
+A registered insurer or registered insurance broker who contravenes or fails to comply with a provision of this Act with which it is his duty to comply as a condition of his registration or continued registration shall be guilty of an offence and liable to a fine not exceeding level eight or to imprisonment for a period not exceeding one year or to both such fine and such imprisonment.
