@@ -1,0 +1,2 @@
+# Long title
+AN ACT to provide for the enforcement in Zimbabwe of civil judgments given in foreign countries and territories and to facilitate the enforcement in foreign countries and territories of civil judgments given in Zimbabwe; to provide for the service in Zimbabwe of civil process issued out of foreign courts and to facilitate the service in foreign countries and territories of civil process issued out of courts in Zimbabwe; to provide for the obtaining of evidence of persons in Zimbabwe in connection with civil cases in foreign countries and territories.
