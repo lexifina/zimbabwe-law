@@ -1,0 +1,2 @@
+# Long title
+AN ACT to regulate and control the public exhibition of films, the importation, production, dissemination and possession of undesirable or prohibited video and film material, publications, pictures, statues and records and the giving of public entertainments; to regulate theatres and like places of public entertainment in the interests of safety; and to provide for matters incidental to the foregoing.
