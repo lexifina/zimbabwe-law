@@ -1,0 +1,2 @@
+# Long title
+AN ACT to empower the City Council of Harare to erect on Stand No. 3169, Salisbury Township, a multi-storeyed building incorporating shops, restaurants, offices and residential flats and to sell the said Stand and multi-storeyed building or to let the said shops, restaurants, offices and residential flats; to validate anything done in pursuance of the foregoing and to provide for matters incidental thereto.
