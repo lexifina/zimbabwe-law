@@ -1,0 +1,3 @@
+# 12. Minutes of proceedings of Committee and of subcommittees
+(1) The Committee shall cause minutes of all proceedings of and decisions taken at any meeting of the Committee or of a subcommittee to be entered in books kept for the purpose.
+(2) Any minutes referred to in subparagraph (1) which purport to be signed by the chairperson of the meeting of the Committee or the subcommittee concerned, as the case may be, to which the minutes relate or by the chairperson of the next following meeting, shall be accepted for all purposes as prima facie proof of the proceedings of and decisions taken at that meeting.
