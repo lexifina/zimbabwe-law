@@ -1,0 +1,4 @@
+# 17. Acquisition security interests in proceeds
+(1) In the case of an acquisition security interest in equipment, a security interest in proceeds has the same priority as the acquisition security interest.
+(2) In the case of an acquisition security interest in inventory or intellectual property a security interest in proceeds has the same priority as the acquisition security interest, except where the proceeds take the form of receivables, negotiable instruments, or rights to payment of funds credited to a deposit account.
+(3) The priority of a security interest in proceeds referred to in subparagraph (2) is conditional on the acquisition secured creditor notifying non-acquisition secured creditors with a security interest in the same kind of asset as the proceeds that, before the proceeds arose, the acquisition secured creditor registered a notice in the Collateral Registry.

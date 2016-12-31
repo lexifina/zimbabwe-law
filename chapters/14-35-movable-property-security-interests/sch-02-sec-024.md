@@ -1,0 +1,7 @@
+# 24. Notification of security interest and payment of receivable
+(1) Notification of a security interest in a receivable is effective when received by the obligor of the receivable if it reasonably identifies the encumbered receivable and the secured creditor.
+(2) Notification of a security interest in a receivable may relate to receivables arising after notification.
+(3) Until the obligor of the receivable receives notification of a security interest in a receivable, it is discharged by paying it in accordance with the original contract; whereafter if the obligor of the receivable receives notification of a security interest in a receivable, it is discharged only by paying the secured creditor; unless otherwise instructed in the notification or subsequently by the secured creditor in writing received by the obligor of the receivable.
+(4) If the obligor of the receivable receives notification of more than one security interest in the same receivable created by the same debtor, it is discharged by paying it in accordance with the first notification received.
+(5) The obligor of the receivable is entitled to request the secured creditor to provide him or her, within a reasonable period of time, adequate proof that the security interest in a receivable has been created.
+(6) Until the secured creditor complies with subparagraph (5), the obligor of the receivable may discharge his or her obligation by paying the debtor, even if the obligor of the receivable has received a notification of a security interest.
