@@ -1,0 +1,4 @@
+# Article 18
+(1) The carrier is liable for damage sustained in the event of the destruction or loss of, or of damage to, any registered baggage or any cargo, if the occurrence which caused the damage so sustained took place during the carriage by air.
+(2) The carriage by air within the meaning of the preceding paragraph comprises the period during which the baggage or cargo is in charge of the carrier, whether in an aerodrome or on board an aircraft, or, in the case of a landing outside an aerodrome, in any place whatsoever.
+(3) The period of the carriage by air does not extend to any carriage by land, by sea or by river performed outside an aerodrome. If, however, such a carriage takes place in the performance of a contract for carriage by air, for the purpose of loading, delivery or trans-shipment, any damage is presumed, subject to proof to the contrary, to have been the result of an event which took place during the carriage by air.
