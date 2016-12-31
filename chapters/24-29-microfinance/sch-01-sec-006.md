@@ -1,0 +1,8 @@
+# 6. Appropriate interaction and collection practices
+(1) Every microfinancier shall behave in a dignified manner towards clients, that is to say, in a way that does not humiliate or degrade them.
+(2) Every microfinancier shall interact with clients in English and ChiShona or SiNdebele or any other indigenous language understood by the client
+(3) Every microfinancier shall have a clearly defined procedure in the case of defaulting clients, and shall notify clients of such procedure as part of the terms and conditions of any loan or credit facility.
+(4) No microfinancier shall, without the client's prior consent, visit a client's house or place of abode or place of employment for the collection of moneys due from the client, unless such visits have been expressly authorised as part of the terms and conditions of the agreement for the loan or credit facility, in which case every such visit must be conducted by persons identified to the client in advance, and must be carried out with the utmost regard for decency and courtesy.
+(5) In any event, there must be no such visits during public holidays (including Sundays) or on any day on which the client or any member of his or her family is celebrating a marriage, or on any occasion set aside by the family of the client for memorialising a bereavement.
+(6) Every microfinancier shall avoid stressful recovery methods and in particular microfinanciers shall not detain ATM cards or demand post-dated cheques as security for any loan or credit facility.
+(7) Microfinanciers should promote a culture of social sensitivity towards their clients, and in particular should endeavour to foster a long-term and individualised relationship with each of their clients.
