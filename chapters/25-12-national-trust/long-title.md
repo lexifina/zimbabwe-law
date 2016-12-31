@@ -1,0 +1,2 @@
+# Long title
+AN ACT to establish a trust for the purpose of accepting and holding property in trust for public purposes, of acquiring and thereafter preserving and protecting for the benefit of the people of Zimbabwe land, buildings, natural resources, fauna, flora and objects of any description which have a national, archaeological, historical or aesthetic interest, and of holding and maintaining lands and buildings as places of public recreation, entertainment, resort or instruction; and to provide for various other matters connected with and incidental to the foregoing.
