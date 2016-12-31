@@ -1,0 +1,2 @@
+# Long title
+AN ACT to define and authorize the units of measurement which may be used in trade; to provide for the uniformity of measuring equipment; to permit the establishment of the Trade Measures Board and the assignment of functions thereto; to provide for the assizing and re-assizing of measuring equipment; to confer powers on certain officials; to provide for the protection of the public in relation to the sale of articles and other transactions by measurement or number; and to provide for matters incidental to or connected with the foregoing.
