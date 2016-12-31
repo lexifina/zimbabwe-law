@@ -1,0 +1,2 @@
+# Long title
+AN ACT to promote and maintain competition in the economy of Zimbabwe; to establish an Industry and Trade Competition Commission and to provide for its functions; to provide for the prevention and control of restrictive practices, the regulation of mergers, the prevention and control of monopoly situations and the prohibition of unfair trade practices; and to provide for matters connected with or incidental to the foregoing.
