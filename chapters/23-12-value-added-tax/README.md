@@ -1,6 +1,6 @@
 # Value Added Tax Act [Chapter 23:12]
 
-Source: ZimLII, https://zimlii.org/akn/zw/act/2002/12/eng@2016-12-31 (read from the Internet Archive copy https://web.archive.org/web/20210927162721id_/https://zimlii.org/akn/zw/act/2002/12/eng@2016-12-31); Act 12 of 2002.
+Source: ZimLII, https://zimlii.org/akn/zw/act/2002/12/eng@2017-03-23 (read from the Internet Archive copy https://web.archive.org/web/20240911223105id_/https://zimlii.org/akn/zw/act/2002/12/eng@2017-03-23); Act 12 of 2002.
 
 | File | Provision |
 | --- | --- |
