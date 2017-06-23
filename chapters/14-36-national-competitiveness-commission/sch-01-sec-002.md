@@ -1,0 +1,4 @@
+# 2. Terms and conditions of service of Commissioners
+(1) Subject to this Schedule, a Commissioner, other than the Chairperson and deputy Chairperson, shall hold office for such period, fixed by the Minister for Commissioners generally, not exceeding three years, from the date of appointment, and upon the expiry of his or her term of office he or she shall be eligible for re-appointment as a Commissioner.
+(2) On the expiry of the period for which a Commissioner has been appointed in terms of subparagraph (1), he or she shall continue to hold office for a period not exceeding six months, until he or she has been re-appointed or his or her successor has been appointed.
+(3) Subject to this Schedule, a Commissioner, other than the Chairperson and deputy Chairperson, shall hold office on such terms and conditions as the Minister may fix for Commissioners generally.
