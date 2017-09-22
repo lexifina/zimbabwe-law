@@ -1,0 +1,1 @@
+[CAP.l4:05 Control of Goods (Open General Import Licence) (Amendment) Notice, 2017 (No.5) IT is hereby notified that the Minister of Industry and Commerce has, in terms of section 4{l)(a) of the Control of Goods (Import and Export) (Commerce) Regulations, 1974. published in Rhodesia Government Notice 766 of 1974, made the following notice:- Title
