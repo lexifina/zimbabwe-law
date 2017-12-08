@@ -1,0 +1,2 @@
+# Article 11 — Status of the Managing Director
+In addition to the immunities, exemptions and privileges specified in Article 9, the Managing Director and, in his or her absence, the Deputy Managing Director acting on his or her behalf, shall be accorded in respect of himself or herself, members of his or her family and his or her personal employees, the immunities, exemptions and privileges accorded to heads of diplomatic missions in conformity with International Law.
