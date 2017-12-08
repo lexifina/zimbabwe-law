@@ -1,0 +1,2 @@
+# Article 1 — Legal status of ZEP-Re (PTA Reinsurance Company)
+Pursuant to provisions of Article 40 of the Agreement establishing the Company, ZEP-Re (PTA Reinsurance Company) is hereby declared to have the legal capacity of a body corporate in Zimbabwe and shall be recognised as a corporate body with international legal personality with the power to acquire or dispose of movable and immovable property and to have the legal capacity required for the performance of its functions under the Treaty.

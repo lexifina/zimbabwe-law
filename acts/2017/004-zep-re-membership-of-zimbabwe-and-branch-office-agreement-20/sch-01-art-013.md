@@ -1,0 +1,3 @@
+# Article 13 — Settlement of disputes
+1. Any dispute between the Company and the Republic of Zimbabwe concerning the interpretation or application of this Agreement or of any supplementary agreement, which is not settled by negotiation or other agreed mode of settlement, shall be referred for final decision or arbitration by tribunal of three arbitrators, one to be appointed by the Managing Director, one to be appointed by the Government of Zimbabwe and the third arbitrator to be chosen by the two or if they should fail to agree on his or her appointment by the Secretary-General of the Common Market for Eastern and Southern Africa (COMESA).
+2. In cases of disputes referred to in paragraph 1 of this Article, the Arbitration Act of Zimbabwe shall be applicable.
