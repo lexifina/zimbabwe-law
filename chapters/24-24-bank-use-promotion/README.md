@@ -1,6 +1,6 @@
 # Bank Use Promotion Act [Chapter 24:24]
 
-Source: ZimLII, https://zimlii.org/akn/zw/act/2004/2/eng@2016-12-31 (read from the Internet Archive copy https://web.archive.org/web/20210927153205id_/https://zimlii.org/akn/zw/act/2004/2/eng@2016-12-31); Act 2 of 2004.
+Source: ZimLII, https://zimlii.org/akn/zw/act/2004/2/eng@2018-03-14 (read from the Internet Archive copy https://web.archive.org/web/20230602231012id_/https://zimlii.org/akn/zw/act/2004/2/eng@2018-03-14); Act 2 of 2004.
 
 | File | Provision |
 | --- | --- |
