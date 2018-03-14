@@ -1,0 +1,2 @@
+# 22K. Tax on exercise of share options granted before 1st February, 2009
+Notwithstanding paragraph (t) of the definition of "gross income" in section 8(1) of the Taxes Act, where an employee was, before the 1st February, 2009, offered shares pursuant to a share option scheme operated by his or her employer, there shall be charged on the sale of any of those shares after that date a tax of five per centum of each United States dollar on the market value of those shares prevailing on the date of the exercise of the option.
