@@ -1,0 +1,3 @@
+# 2A. Meaning of small or medium enterprise or business
+(1) In this section, a "Scheduled Act" means this Act or any of the other Acts specified in the First Schedule ('the Scheduled Acts") to the Revenue Authority Act (No. 17 of 1999).
+(2) For the purposes of any Scheduled Act, a reference to a "small enterprise", "small business", "medium-sized enterprise", "medium-sized business", "small or medium enterprise", "small or medium sized enterprise, "small or medium enterprise", or "small or medium sized business" shall bear the meaning assigned to any identical or related term in the Small and Medium Enterprises Act or any other law that may be substituted for the same.
