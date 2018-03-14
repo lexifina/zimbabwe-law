@@ -1,0 +1,5 @@
+# 22E. Carbon tax
+(1) The carbon tax chargeable in terms of section 36E of the Taxes Act shall be paid at the rate of one point three United States cents per litre of diesel and four United States cents per litre of petrol of the cost, insurance, freight value (as defined in the Customs and Excise Act of petroleum product, whichever is the greater amount, imported by—
+(a) the State oil procurement entity or other person or entity importing petroleum product for his or her own consumption; or
+(b) any person licensed by the Minister responsible for energy to import the petroleum product in bulk.
+(2) In addition, a visitor to Zimbabwe who uses within Zimbabwe a motor vehicle registered outside Zimbabwe shall, upon entering Zimbabwe, and for each month or part of a month during which he or she visits Zimbabwe, pay carbon tax in respect of such vehicle to the Zimbabwe Revenue Authority in United States dollars (or the equivalent in Euros or in any other currency denominated under the Exchange Control (General) Order, 1996 (Statutory Instrument 110 of 1996) at the prevailing international cross rate of exchange), at the rate of ten United States dollars per vehicle.
