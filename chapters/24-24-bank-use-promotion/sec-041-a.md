@@ -12,7 +12,7 @@ without the express approval of the Director given subject to the conditions spe
 (6) The court may make a freezing order for any definite or indefinite period in relation to any one or more accounts referred to in an application brought under this section where it is satisfied that there are reasonable grounds to believe that the account or accounts in question are concerned in any violation of or are being used for violating any cited provision of this Act, the Exchange Control Act or the Money Laundering Act:
 Provided that—
 (a) no freezing order may be issued for a definite period exceeding twelve months without the Director applying for an extension of the order in the same way that he or she applied for the original order;
-(b) a freezing order issued for an indefinite period shall lapse at the end of the twelfth month on the date after was issued unless the Director applies (in the same way that he or she applied for the original order for a renewal of the order or for an order having effect for a definite period
+(b) a freezing order issued for an indefinite period shall lapse at the end of the twelfth month on the date after was issued unless the Director applies (in the same way that he or she applied for the original order) for a renewal of the order or for an order having effect for a definite period.
 (7) The temporary freezing order shall prevent—
 (a) the sanctioned person or any person acting on his or her behalf in whatever capacity from—
 (i) operating any account affected by the order; or
