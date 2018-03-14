@@ -1,6 +1,6 @@
 # Value Added Tax Act [Chapter 23:12]
 
-Source: ZimLII, https://zimlii.org/akn/zw/act/2002/12/eng@2017-03-23 (read from the Internet Archive copy https://web.archive.org/web/20240911223105id_/https://zimlii.org/akn/zw/act/2002/12/eng@2017-03-23); Act 12 of 2002.
+Source: ZimLII, https://zimlii.org/akn/zw/act/2002/12/eng@2018-03-14 (read from the Internet Archive copy https://web.archive.org/web/20220404065939id_/https://zimlii.org/akn/zw/act/2002/12/eng@2018-03-14); Act 12 of 2002.
 
 | File | Provision |
 | --- | --- |
@@ -18,10 +18,10 @@ Source: ZimLII, https://zimlii.org/akn/zw/act/2002/12/eng@2017-03-23 (read from 
 | [sec-011.md](sec-011.md) | 11. Exempt supplies |
 | [sec-012.md](sec-012.md) | 12. Collection of tax on importation of goods, determination of value thereof and exemptions from tax |
 | [sec-012-a.md](sec-012-a.md) | 12A. Deferment of collection of tax on capital goods |
-| [sec-012-b.md](sec-012-b.md) | 12B. *** |
+| [sec-012-b.md](sec-012-b.md) | 12B. Collection of tax on exportation of unbeneficiated lithium, determination of value thereof |
 | [sec-012-c.md](sec-012-c.md) | 12C. Collection of tax on exportation of unbeneficiated hides, determination of value thereof |
 | [sec-012-d.md](sec-012-d.md) | 12D. Collection of tax on exportation of unbeneficiated platinum, determination of value thereof |
-| [sec-012-e.md](sec-012-e.md) | 12E. *** |
+| [sec-012-e.md](sec-012-e.md) | 12E. Collection of tax on exportation of uncut and cut dimensional stone, determination of value thereof |
 | [sec-013.md](sec-013.md) | 13. Collection of value-added tax on imported services, determination of value thereof and exemptions from tax |
 | [sec-014.md](sec-014.md) | 14. Accounting basis |
 | [sec-015.md](sec-015.md) | 15. Calculation of tax payable |
