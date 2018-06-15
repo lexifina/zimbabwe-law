@@ -1,0 +1,6 @@
+[CONSTITUTION Assignment of Functions (The President of the Republic of Zimbabwe) Notice, 2018 IT is hereby notified, that His Excellency the President has, in terms of section 104(1) of the Constitution as read with section37(2) of the Interpretation Act (Chapter I :01], reserved to himself-
+(a) the administration of the Acts set out in the Schedule;
+and
+(b) the functions conferred or imposed on his office save to the extent that those functions have not been assigned to some other Minister.
+Assignment of Functions (Office of the President and Cabinet) Notice, 2014, published in Statutory Instrument 19 of 2014, and AssignmentofFunctions (Office oflhe President and Cabinet) Notice, 2016, published in Statutory Instrument 107 of 2016, arc hereby repealed.
+ScHEDULE ACfS RESERVED TO THE PRESIDENT Commissions of Inquiry Act l Chapter 10:07] Emergency Powers Act [Chapter 11 :04] Honours and AwardsA.ct [Chapter 10:11] Interception of Communication Act [Chapter lJ :20] Presidential Pension and Retirement Benefits Act [Chapter 2:05] Presidential Salary and Allowances Act [Chapter 2:06] Presidential Powers (Temporary Measures) Act [Chapter 10:20] Zimbabwe National Security Council Act [Cluzpler 11 :22}
