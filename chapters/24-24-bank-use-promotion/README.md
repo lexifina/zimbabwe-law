@@ -1,19 +1,19 @@
 # Bank Use Promotion Act [Chapter 24:24]
 
-Source: ZimLII, https://zimlii.org/akn/zw/act/2004/2/eng@2018-03-14 (read from the Internet Archive copy https://web.archive.org/web/20230602231012id_/https://zimlii.org/akn/zw/act/2004/2/eng@2018-03-14); Act 2 of 2004.
+Source: ZimLII, https://zimlii.org/akn/zw/act/2004/2/eng@2018-07-20 (read from the Internet Archive copy https://web.archive.org/web/20230601025414id_/https://zimlii.org/akn/zw/act/2004/2/eng@2018-07-20); Act 2 of 2004.
 
 | File | Provision |
 | --- | --- |
 | [long-title.md](long-title.md) | Long title |
 | [sec-001.md](sec-001.md) | 1. Short title and commencement |
 | [sec-002.md](sec-002.md) | 2. Interpretation |
-| [sec-003.md](sec-003.md) | 3. Establishment of Bank Use Promotion and Suppression of Money Laundering Unit |
-| [sec-004.md](sec-004.md) | 4. Functions of the Unit |
-| [sec-005.md](sec-005.md) | 5. Inspectorate of the Unit |
-| [sec-006.md](sec-006.md) | 6. Powers of inspectors |
-| [sec-007.md](sec-007.md) | 7. Power of Director to issue directives to financial institutions for purposes of this Act |
-| [sec-008.md](sec-008.md) | 8. Reports of the Unit |
-| [sec-009.md](sec-009.md) | 9. Bank Use Promotion and Suppression of Money Laundering Advisory Committee |
+| [sec-003.md](sec-003.md) | 3. *** |
+| [sec-004.md](sec-004.md) | 4. *** |
+| [sec-005.md](sec-005.md) | 5. *** |
+| [sec-006.md](sec-006.md) | 6. *** |
+| [sec-007.md](sec-007.md) | 7. *** |
+| [sec-008.md](sec-008.md) | 8. *** |
+| [sec-009.md](sec-009.md) | 9. *** |
 | [sec-010.md](sec-010.md) | 10. Traders, parastatals and moneylenders to open and keep accounts with financial institutions |
 | [sec-010-a.md](sec-010-a.md) | 10A. Designated payees to afford electronic payment facilities |
 | [sec-011.md](sec-011.md) | 11. Traders and parastatals to bank surplus cash in an account within a certain time |
