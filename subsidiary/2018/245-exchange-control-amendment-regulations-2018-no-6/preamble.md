@@ -1,0 +1,1 @@
+Exchange Control (Amendment) Regulations, 2018 (No. 6) IT is hereby notiﬁ ed that His Excellency the President, in terms of section 2 of the Exchange Control Act [Chapter 22:05], has made the following regulations:—
