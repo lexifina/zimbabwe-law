@@ -1,0 +1,2 @@
+# 22J. Credit where tax has been withheld
+If a person to whom a capital gain has accrued proves to the Commissioner's satisfaction that capital gains withholding tax has been paid in respect of that capital gain, the capital gains withholding tax shall be allowed as a credit against any capital gains tax chargeable in terms of this Act in respect of that capital gain, and any excess shall be refunded.
