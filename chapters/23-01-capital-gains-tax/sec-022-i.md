@@ -1,0 +1,4 @@
+# 22I. Refund of overpayments
+(1) If it is proved to the satisfaction of the Commissioner that any person has been charged with capital gains withholding tax in excess of the amount properly chargeable to him in terms of this Part, the Commissioner shall authorise a refund in so far as it has been overpaid:
+Provided that the Commissioner shall not authorise any such refund unless a claim for it is made within six years of the date on which the tax was paid.
+(2) The Commissioner shall pay interest, calculated at a rate to be fixed by the Minister by statutory instrument, on any amount of capital gains withholding tax overpaid that is not refunded by him or her within sixty days of the date when the taxpayer claimed the refund or the date of completion of the assessment, whichever is the later date, unless the overpayment was due to an incomplete or defective return or other error on the part of the taxpayer, and not to an error on the part of the Commissioner.
