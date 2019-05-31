@@ -1,0 +1,1 @@
+Plant Pests and Diseases (Importation) (Amendment) Regulations, 2019 (No. 4) IT is hereby notiﬁ ed that the Minister of Lands, Agriculture and Rural Resettlement has, in terms of sections 8 and 29 of the Plant Pests and Diseases Act [Chapter 19:08], made the following regulations:—
