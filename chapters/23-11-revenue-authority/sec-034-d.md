@@ -1,0 +1,2 @@
+# 34D. Offsetting of tax refunds against tax liabilities
+Wherever in any Act specified in the First Schedule ("the Scheduled Acts") provision is made for the refund of any amount of tax overpaid, that provision is to be understood as permitting the Commissioner-General to offset the amount of the refund due to a person against any liability of that person to the Commissioner-General for outstanding tax, whether that tax is imposed under the same Act by virtue of which the refund is to be made or is imposed under any other Scheduled Act.
