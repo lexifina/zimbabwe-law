@@ -1,0 +1,2 @@
+# Long title
+AN ACT to establish the Zimbabwe Revenue Authority for the collection of certain revenues of the State and to provide for the Authority's functions, powers and management; to provide for the funds of the Authority; to amend the Betting and Totalizator Control Act, the Capital Gains Tax Act, the Customs and Excise Act, the Fiscal Appeal Court Act, the Income Tax Act, the Income Tax (Transitional Period Provisions) Act, the Stamp Duties Act and the Tax Reserve Certificates Act; and to provide for matters connected with or incidental to the foregoing.
