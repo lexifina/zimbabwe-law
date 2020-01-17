@@ -1,0 +1,16 @@
+# Collective Bargaining Agreement: Cost of Living Adjustment: National Employment Council for Zimbabwe Schools Development Associations and Committees
+
+Source: Veritas, https://www.veritaszim.net/node/3890 (SI 2020-005 Collective Bargaining Agreement- Cost of Living Adjustment- National Employment Council for Zimbabwe Schools Development Associations and Committees.pdf)
+
+| File | Provision |
+| --- | --- |
+| [preamble.md](preamble.md) | [CAP 28:01 Collective Bargaining Agreement: Cost of Living Adjustment: |
+| [sec-001.md](sec-001.md) | 1. Notwithstanding the date of signature or publication hereof, this agreement shall be deemed to have come into operation on the 1st of August, 2019. |
+| [sec-002.md](sec-002.md) | 2. Increments to be reviewed after three months. |
+| [sec-003.md](sec-003.md) | 3. Schools Development Associations/Committees employers with employees earning salaries above the minimum per grade stipulated in the tables below should not reduce salaries for their employees, however only when ﬁ nancial incapacity is established at the workplace, should they apply for exemption. |
+| [sec-004.md](sec-004.md) | 4. Housing and transport allowance to be negotiated at Works Council level, where disputes arise, the disputes are to be referred to the NEC ZSDA/C. |
+| [sec-005.md](sec-005.md) | 5. Schools Development Associations/Committees already paying their employees above the stipulated minimum wages shall continue to do so. |
+| [sec-006.md](sec-006.md) | 6. Schools Development Associations/Committees employers that are not able to award these increases should apply for exemption Collective Bargaining Agreement: Cost of Living Adjustment: |
+| [sec-007.md](sec-007.md) | 7. The employer shall be responsible for deducting and remitting statutory dues to the respective accounts for: |
+| [sec-008.md](sec-008.md) | 8. Interpretation of Grades Grade Occupation General worker, cleaner, ﬁ eld worker, poultry attendant Swimming pool attendant, launderer, leading hand, assistant ofﬁ ce orderly, water attendant, hostel aid, waiter Driver (class 3), ofﬁ ce orderly, clerk class 1, assistant cook, boiler attendant, child minder, welder class 4, tractor driver, nurse aid Driver (class 4), senior ofﬁ ce orderly, clerk class 2, machine operator, security guard, senior waiter, handy person, welder class 3 Telephone/switchboard operator, receptionist/clerk, typist/clerk class 3, tuck-shop keeper, welder class 2, driver class 2, head/ grounds supervisor, security supervisor Driver (Class 1), Cook, Caretaker Rehabilitation assistant, assistant house keeper, art room assistant Housekeeper, assistant librarian, laboratory assistant, mechanic, plumber, electrician, welder class 1, builder, carpenter, painter, Head Cook/Chef Secretary (Clerical), farm manager, matron/boarding master Accounts Clerk/ Bookkeeper (Class 4) Untrained Teacher/Trainer, Lecturer/Tutor/Coach, Journeyman, Librarian, ECD Teacher Bursar/Accounting Ofﬁ cer, Senior Bookkeeper, Administrator, Sports Director Accountant (experienced), Occupational Therapist, Physio- Therapist, Speech Therapist |
+| [sec-009.md](sec-009.md) | 9. Interpretation of Wage Schedules Schedule 1 "A" and "B" are for schools which are charging school levies between $10,00 and $35,00. |
