@@ -1,0 +1,1 @@
+Shop Licences (Bulawayo) (Fees) Notice, 2020 IT is hereby notiﬁ ed that the Minister of Local Government, Public Works and National Housing, has, in terms of section 13 of the Shop Licences Act [Chapter 14:17], made the following notice:—
