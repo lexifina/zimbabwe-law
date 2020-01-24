@@ -1,0 +1,6 @@
+Collective Bargaining Agreement: Printing, Packaging and Newspaper Industry IT is hereby notiﬁ ed, in terms of section 80 of the Labour Act
+[Chapter 28:01], that the Minister of Labour and Social Welfare has approved the publication of the Collective Bargaining Agreement as set out in the Schedule.
+This agreement was registered in terms of section 79 of the Act.
+SCHEDULE EMPLOYMENT COUNCIL FOR THE PRINTING,
+PACKAGING AND NEWSPAPER INDUSTRY COLLECTIVE BARGAINING AGREEMENT: PRINTING,
+PACKAGING AND NEWSPAPER INDUSTRY Further Agreement This further agreement shall be read as one with the appendix on salary and wage schedule published as Statutory Instrument 174 of 2012, dated 9th November, 2012 (hereinafter referred to as "the principal agreement"), in accordance with the provisions of the Labour Act made and entered into between the Federation of Printing, Packaging and Newspaper Proprietors of Zimbabwe (Federation of Master Printers) (hereinafter referred to as "the employers" or employers' organisation"), of the one part, and the Zimbabwe Graphical Workers' Union (hereinafter referred to as "the employees" or the "trade union"), of the other part, being parties to the National Employment Council of the Printing, Packaging and Newspaper Industry.
