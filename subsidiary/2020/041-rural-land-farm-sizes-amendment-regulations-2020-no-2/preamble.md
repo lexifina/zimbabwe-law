@@ -1,0 +1,1 @@
+Rural Land (Farm Sizes) (Amendment) Regulations, 2020 (No. 2) IT is hereby notiﬁ ed that the Minister of Lands, Agriculture, Water and Rural Resettlement has, in terms of section 21 of the Land Commission Act [Chapter 20:29], made the following regulations:—
