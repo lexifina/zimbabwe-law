@@ -1,0 +1,1 @@
+Mining (General) (Amendment) Regulations, 2020 (No. 22) IT is hereby notiﬁ ed that the Minister of Mines and Mining Development has, in terms of section 403 of the Mines and Mining Development Act [Chapter 21:05], made following regulations:—
