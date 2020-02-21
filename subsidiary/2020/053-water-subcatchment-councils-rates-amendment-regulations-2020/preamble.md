@@ -1,0 +1,1 @@
+Water (Subcatchment Councils) (Rates) (Amendment) Regulations, 2020 (No. 7) THE Minister of Lands, Agriculture, Water and Rural Resettlement has, in terms of section 119 of the Water Act [Chapter 20:24], and after consultation with the Subcatchment Councils, made the following regulations:—
