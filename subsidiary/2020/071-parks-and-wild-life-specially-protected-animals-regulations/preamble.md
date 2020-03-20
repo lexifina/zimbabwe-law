@@ -1,0 +1,1 @@
+Parks and Wild Life (Specially Protected Animals) Regulations, 2020 IT is hereby notiﬁ ed that the Minister of Environment, Climate, Tourism and Hospitality Industry has, in terms of section 128 of the Parks and Wild Life Act [Chapter 20:14], made the following regulations:—
