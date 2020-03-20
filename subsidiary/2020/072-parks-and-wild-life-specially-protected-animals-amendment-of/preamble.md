@@ -1,0 +1,1 @@
+Parks and Wild Life (Specially Protected Animals) (Amendment of the Sixth Schedule to the Act) Notice, 2020 IT is hereby notiﬁ ed that the Minister of Environment, Climate, Tourism and Hospitality Industry has, in terms of section 43 of the Parks and Wild Life Act [Chapter 20:14], amended the Sixth Schedule to the Act as follows:—
