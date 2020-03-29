@@ -1,0 +1,1 @@
+Exchange Control (Exclusive Use of Zimbabwe Dollar for Domestic Transactions) (Amendment) Regulations, 2020 (No. 2) IT is hereby notiﬁ ed that His Excellency the President, in terms of section 2 of the Exchange Control Act [Chapter 22:05], has made the following regulations:—
