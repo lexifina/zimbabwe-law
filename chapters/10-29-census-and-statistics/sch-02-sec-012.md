@@ -1,0 +1,3 @@
+# 12. Minutes of proceedings of Board and committees
+(1) The Board shall cause minutes of all proceedings of and decisions taken at every meeting of the Board or of a committee of the Board to be entered in books kept for the purpose.
+(2) Any minutes referred to in subparagraph (1) which purport to be signed by the chairperson of the meeting to which the minutes relate or by the chairperson of the next meeting of the Board or the committee concerned, as the case may be, shall be accepted for all purposes as prima facie evidence of the proceedings of and decisions taken at the meeting concerned.
