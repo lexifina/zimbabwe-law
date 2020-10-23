@@ -1,0 +1,3 @@
+# 9. Validity of decisions and acts of Board
+(1) No decision or act of the Board or act done under the authority of the Board shall be invalid solely because there were one or more vacancies on the Board when the decision was taken or the act was done or authorised or a disqualified person partook in the act or decision.
+(2) If any decision or other act of the Board is rendered invalid through a procedural irregularity, the Board may at a duly convened meeting ratify the decision or act, and any decision or act so ratified shall be valid in all respects with effect from the date of its ratification.
