@@ -1,0 +1,2 @@
+# Long title
+AN ACT to establish the National Prosecuting Authority Board and to provide for its functions; to provide for the appointment of the National Director of Public Prosecutions; to provide for the administration of the National Prosecuting Authority and the conditions of service of its members; to provide for the transfer of persons from the Civil Service to the National Prosecuting Authority; and to provide for matters connected with or incidental to the foregoing.
