@@ -1,0 +1,1 @@
+Deeds Registries (Amendment) Regulations, 2021 (No. 17) IT is hereby notiﬁ ed that the Minister of Justice, Legal and Parliamentary Affairs has, in terms of section 96 of the Deeds Registries Act [Chapter 20:05] made the following regulations—
