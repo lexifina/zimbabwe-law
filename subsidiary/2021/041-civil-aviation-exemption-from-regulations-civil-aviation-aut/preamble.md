@@ -1,0 +1,2 @@
+Civil Aviation (Exemption from Regulations: Civil Aviation Authority of Zimbabwe Exemption of B767 Flight Deck Crew to Conduct a Proficiency Check) (Pilot Proficiency Checks Exemption) Notice, 2021 IT is hereby notified that the Minister of Transport and Infrastructural Development, after consultation with the Board, has, in terms of section 80 of the Civil Aviation Act [Chapter 13:16], made the following notice:—
+Title
