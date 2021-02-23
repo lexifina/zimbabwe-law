@@ -1,0 +1,14 @@
+# Mining (General) (Amendment) Regulations, 2021 (No. 25)
+
+Source: Veritas, https://www.veritaszim.net/node/4777 (SI 2021-046 Mining (General) (Amendment) Regulations, 2021 (No. 25).pdf)
+
+| File | Provision |
+| --- | --- |
+| [preamble.md](preamble.md) | Mining (General) (Amendment) Regulations, 2021 (No. 25) IT is hereby notified that the Minister of Mines and Mining Development has, in terms of section 403 of the Mines and Minerals Act [Chapter 21:05], made following regulations:— |
+| [sec-001.md](sec-001.md) | 1. These regulations may be cited as the Mining (General) |
+| [sec-002.md](sec-002.md) | 2. The Mining (General) Regulations, 1977, published in Statutory Instrument 247 of 1977, are amended by the repeal of the Second Schedule and substitution of the following-- |
+| [sec-003.md](sec-003.md) | 3. REGISTRATIONS Section 15(1)(c) Registration as an approved prospector valid for 5 years 20 000,00 Section 45 Registration fee for base minerals (Special block) 3 750,00 Registration for toll elution plants 5 000,00 Registration for special grant -Part XIX 5 000,00 Section 45 Registration to mine base minerals (Ordinary block) 2 000,00 Registration to deal in Precious Stones (Valid for 5 years) 100 000,00 Section 59 Duplicate Certificate of Registration 750,00 Section 135 Registration of a mining lease 25 000,00 Section 159 Registration of a special mining lease 50 000,00 Section 45 Application for registration of precious metal block 1 000,00 Nature of Fee Approved Fee (ZWL) Section 45 Registration of precious stones blocks 1 000,00 Section 48 Registration fee for a Site 250,00 |
+| [sec-004.md](sec-004.md) | 4. ANNUAL INSPECTIONS Section 197 (1) 1st Inspection block of claims (Base minerals, precious metals) and mining lease 500,00, per 5 ha Section 218 Annual fee for block of claims, special grants and mining leases of Precious Stones 1 125,00, per 5 ha Nature of Fee Approved Fee (ZWL) Section 198/199 2nd and subsequent inspection for block of claims |
+| [sec-005.md](sec-005.md) | 5. RENEWALS Section 293 Renewal for mining special grant under Part XIX 5 000,00 Section 299 Application for extension for mining special Grant Part XX 50 000,00 Section 16 Renewal for a Certificate of Registration as Approved Prospector (CRAP) 2 500,00 |
+| [sec-006.md](sec-006.md) | 6. TRANSFERS Section 275(7) Certificate of registration after transfer per mining block 2 500,00 Mining (General) (Amendment) Regulations, 2021 (No. 25) Nature of Fee Approved Fee (ZWL) Section 275 Transfer of donated block of mining claims 5 000,00 Transfer of a mining lease 10 000,00 |
+| [sec-007.md](sec-007.md) | 7. MISCELLANEOUS FEES Conversion of block 1 000,00 Search Fee 50,00 trading on a 50,00 Trading on a mining location 250,00 Nature of Fee Approved Fee (ZWL) Permit to transport ore (3 months) 100,00 Application for special grant Part XIX 500,00 EPO Extension Fee 10 000,00 Printing of claims plan Maps |
