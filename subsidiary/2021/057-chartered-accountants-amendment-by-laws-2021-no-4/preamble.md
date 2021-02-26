@@ -1,0 +1,1 @@
+Chartered Accountants (Amendment) By-laws, 2021 (No. 4) IT is hereby notiﬁ ed that the Minister of Finance and Economic Development has, in terms of section 20 of the Chartered Accountants Act [Chapter 27:02], approved the following by-laws made by the Council of the Institute of Chartered Accountants of Zimbabwe:—
