@@ -1,0 +1,2 @@
+Harare (Cemeteries) (Amendment) Regulations, 2021 (No. 28) IT is hereby notiﬁ ed that the Minister of Local Government and Public Works has, in terms of section 229 of the Urban Councils Act [Chapter 29:15], as read with section 33 of the Cemeteries Act
+[Chapter 5:04], approved the following regulations made in terms of section 12 of the Cemeteries Act [Chapter 5:04], by the City Council of Harare, in its capacity as trustee of Harare Cemeteries:—
