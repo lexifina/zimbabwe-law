@@ -1,0 +1,2 @@
+# Long title
+TO make further provision with regard to functions of the Zimbabwe Media Commission; to provide for the manner in which the Commission exercises its functions; to provide for the investigation and hearing procedure by the Commission of complaints received; to provide for the secretariat of the Commission; to bring the Commission into operation and to provide for matters connected with or incidental to the foregoing.
