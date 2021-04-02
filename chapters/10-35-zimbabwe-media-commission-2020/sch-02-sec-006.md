@@ -1,0 +1,3 @@
+# 6. Validity of decisions and acts of Commission
+(1) No decision or act of the Commission or act done under the authority of the Commission shall be invalid solely because there were one or more vacancies on the Commission when the decision was taken or the act was done or authorised or a disqualified person partook in the act or decision.
+(2) If any decision or other act of the Commission is rendered invalid through a procedural irregularity, the Commission may at a duly convened meeting ratify the decision or act, and any decision or act so ratified shall be valid in all respects with effect from the date of its ratification.
