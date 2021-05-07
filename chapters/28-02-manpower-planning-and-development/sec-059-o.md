@@ -1,0 +1,4 @@
+# 59O. Minister may give policy directions to Council
+(1) The Minister may give general directions of policy to the Board and the Council shall take all necessary steps to comply with them.
+(2) If the Council has failed to carry out any duty imposed upon it by this Act or any other law, the Minister may direct the Council to take such action as he or she considers necessary to rectify the matter within such time as he or she may specify: Provided that before doing so the Minister shall give the Council an opportunity to make such representations as it may wish to make in the matter.
+(3) If the Council fails to take action in accordance with a direction in terms of subsection (2) within the time specified by the Minister, the Minister may take appropriate action on behalf of the Council to rectify the matter.
