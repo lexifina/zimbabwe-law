@@ -1,0 +1,3 @@
+# 59I. Consultations re conditions of service of members of Tertiary Education service
+(1) The Council shall endeavour to engage in regular consultations and negotiations with technical, vocational and teacher's colleges advisory boards and recognised associations and organisations in regard to the conditions of service of members of the tertiary education service who are represented by the recognised associations or organisations concerned.
+(2) Notwithstanding subsection (1), conditions of service fixed or determined under this Act shall not be invalid solely on the ground that they were not agreed to by all the parties to any consultation in terms of subsection (1).

@@ -1,0 +1,4 @@
+# 59L. Investigation and adjudication of misconduct cases
+(1) Any case involving misconduct or suspected misconduct on the part of a member of the Tertiary Education Service employed by a Government technical, vocational and teacher's college shall be investigated, adjudicated upon and punished by the Council, or by such person or authority as may be prescribed in service regulations.
+(2) Any case involving misconduct or suspected misconduct on the part of a member of the Tertiary Education Service shall be investigated, adjudicated upon and punished by the appropriate person or authority prescribed in service regulations.
+(3) The procedure to be followed in the investigation and adjudication of misconduct cases referred to in subsection (1) or (2), and the punishments that may be imposed upon members of the Tertiary Education Service found guilty of misconduct, shall be as prescribed in service regulations.
