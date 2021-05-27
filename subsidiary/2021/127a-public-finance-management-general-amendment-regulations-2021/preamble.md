@@ -1,0 +1,1 @@
+Public Finance Management (General) (Amendment) Regulations, 2021 (No. 1) IT is hereby notiﬁ ed that the Minister of Finance and Economic Development has, pursuant to section 92 of the Public Finance Management Act [Chapter 22:19], made the following regulations:—
