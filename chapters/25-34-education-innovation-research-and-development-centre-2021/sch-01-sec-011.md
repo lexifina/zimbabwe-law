@@ -1,0 +1,2 @@
+# 11. Validity of decisions and acts of Council and committees
+No decision or act of the Council or a committee or act that is authorised by the Council or a committee shall be invalid solely because there was a vacancy in the membership of the Council or the committee or because a disqualified person purported to act as a member of the Council or the committee, as the case may be, at the time the decision was taken or the act was done or authorised.
