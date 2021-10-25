@@ -1,0 +1,2 @@
+# Long title
+AN ACT to establish the Attorney-General's Office Board and to provide for its functions; to constitute the Attorney-General's Office and to provide for its administration and the conditions of service of its members; to provide for the transfer of persons from the Public Service to the Attorney-General's Office; to make consequential amendments to various Acts; and to provide for matters connected with or incidental to the foregoing.
