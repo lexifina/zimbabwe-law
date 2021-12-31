@@ -1,0 +1,8 @@
+# 9. Indemnity for facilitators and duty of confidentiality by Reserve Bank, etc.
+(1) Any duty of confidentiality required to be observed by a facilitator (being a facilitator who facilitated the illegal expatriation of property knowing that the property in question was being illegally expatriated) in relation to his or her principal by virtue of any privilege, contract or law is hereby waived in relation to every disclosure made by the facilitator for the purpose of obtaining an amnesty under this Schedule, and no criminal or civil liability will attach to a facilitator who applies for an amnesty under this Schedule and makes any disclosures for that purpose.
+(2) No action shall lie against any facilitator for the doing of any act required to be done to enable any illegally expatriated property to be repatriated for the purposes of this Schedule.
+(3) The Exchange Control Inspectorate Department, the Reserve Bank, and any person employed or retained by either of the foregoing shall not disclose any information acquired by them through the exercise of their func- tions in terms of this Schedule except—
+(a) with the consent of the applicant who disclosed the information; or
+(b) pursuant to an order of court for the purpose of legal proceedings under this Schedule or any other law; or
+(c) to the extent that it may be necessary to do so for the purpose of this Schedule or any other law to an agent of the Reserve Bank.
+(4) Any person who contravenes subparagraph (3) shall be guilty of an offence and liable to a fine not exceeding one hundred thousand dollars or imprisonment for a period not exceeding one year or both such fine and such imprisonment.
