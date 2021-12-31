@@ -1,0 +1,3 @@
+# 3. Non-application of certain criminal and other laws in respect of amnestied conduct
+(1) Subject to this Schedule, for the purpose of this amnesty, the violation of any provision of this Act or the criminal law of Zimbabwe for which an amnestied person would, but for this Schedule, be liable to be prosecuted by the National Prosecuting Authority shall not be deemed to be criminal conduct
+(2) Section 10 of this Act, and section 34B ("Reward for information") of the Revenue Authority Act (No. 17 of 1999) shall not apply to any information provided or measure taken which relates to an offence for which an amnestied person is not liable by virtue of this Schedule to be prosecuted by the National Prosecuting Authority.
