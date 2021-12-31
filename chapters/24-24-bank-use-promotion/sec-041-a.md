@@ -1,5 +1,5 @@
 # 41A. Freezing orders
-(1) The Director may, without notice of his or her intended action to the affected person and financial institution, serve upon that person and the financial institution concerned, a written temporary freezing order having effect for not more than fourteen days in respect of the account or accounts of any person (hereinafter called "the sanctioned person") reasonably suspected of violating any provision of this Act, the Exchange Control Act or the Money Laundering Act.
+(1) The Director may, without notice of his or her intended action to the affected person and financial institution, serve upon that person and the financial institution concerned, a written temporary freezing order having effect for not more than ninety days in respect of the account or accounts of any person (hereinafter called "the sanctioned person") reasonably suspected of violating any provision of this Act, the Exchange Control Act or the Money Laundering Act.
 (2) The temporary freezing order shall prevent—
 (a) the sanctioned person or any person acting on his or her behalf in whatever capacity from—
 (i) operating any account affected by the order; or
