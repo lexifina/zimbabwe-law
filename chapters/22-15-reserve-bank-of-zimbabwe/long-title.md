@@ -1,0 +1,2 @@
+# Long title
+AN ACT to confer and impose functions on the Reserve Bank of Zimbabwe and to provide for its management; to regulate the issue of banknotes and coins; to provide for matters connected with banking, currencies, monetary policy and coinage; to provide for the supervision of banking institutions; to authorise the provision of information to foreign regulatory authorities; to repeal the Reserve Bank of Zimbabwe Act; and to provide for matters connected with or incidental to the foregoing.
