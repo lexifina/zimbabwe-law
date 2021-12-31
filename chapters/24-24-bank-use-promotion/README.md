@@ -1,6 +1,6 @@
 # Bank Use Promotion Act [Chapter 24:24]
 
-Source: ZimLII, https://zimlii.org/akn/zw/act/2004/2/eng@2018-07-20 (read from the Internet Archive copy https://web.archive.org/web/20230601025414id_/https://zimlii.org/akn/zw/act/2004/2/eng@2018-07-20); Act 2 of 2004.
+Source: ZimLII, https://zimlii.org/akn/zw/act/2004/2/eng@2021-12-31 (read from the Internet Archive copy https://web.archive.org/web/20220516060732id_/https://zimlii.org/akn/zw/act/2004/2/eng@2021-12-31); Act 2 of 2004.
 
 | File | Provision |
 | --- | --- |
@@ -28,6 +28,7 @@ Source: ZimLII, https://zimlii.org/akn/zw/act/2004/2/eng@2018-07-20 (read from t
 | [sec-020.md](sec-020.md) | 20. Repeated contraventions of sections 10, 10A, 11, 12, 13, 14, 15, 16 and 17 |
 | [sec-021.md](sec-021.md) | 21. Temporary restrictions on cash withdrawals from financial institutions |
 | [sec-022.md](sec-022.md) | 22. Unlawful hoarding of cash |
+| [sec-022-a.md](sec-022-a.md) | 22A. Civil penalty orders and amendment or substitution of Schedule |
 | [sec-023.md](sec-023.md) | 23. *** |
 | [sec-024.md](sec-024.md) | 24. *** |
 | [sec-025.md](sec-025.md) | 25. *** |
@@ -79,3 +80,10 @@ Source: ZimLII, https://zimlii.org/akn/zw/act/2004/2/eng@2018-07-20 (read from t
 | [sch-04-sec-006.md](sch-04-sec-006.md) | 6. Proof and modalities of compliance |
 | [sch-04-sec-007.md](sch-04-sec-007.md) | 7. Confidentiality |
 | [sch-04-sec-008.md](sch-04-sec-008.md) | 8. Failure to avail oneself of the amnesty |
+| [sch-05-sec-001.md](sch-05-sec-001.md) | 1. Interpretation in the Fourth Schedule |
+| [sch-05-sec-002.md](sch-05-sec-002.md) | 2. Power of designated officer to issue civil penalty orders |
+| [sch-05-sec-003.md](sch-05-sec-003.md) | 3. Service and enforcement of civil penalties and destination of proceeds thereof |
+| [sch-05-sec-004.md](sch-05-sec-004.md) | 4. Limitation on issuance and enforcement of civil penalty orders |
+| [sch-05-sec-005.md](sch-05-sec-005.md) | 5. When hearings on question whether to serve civil penalty orders may be held |
+| [sch-05-sec-006.md](sch-05-sec-006.md) | 6. Evidentiary provisions in connection with civil penalty orders |
+| [sch-05-sec-007.md](sch-05-sec-007.md) | 7. Designated officers |
