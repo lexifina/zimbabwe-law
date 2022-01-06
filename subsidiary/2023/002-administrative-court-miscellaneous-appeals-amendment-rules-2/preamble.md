@@ -1,0 +1,1 @@
+Administrative Court (Miscellaneous Appeals) (Amendment) Rules, 2023 (No. 1) IT is hereby notified that the Minister of Justice, Legal and Parliamentary Affairs and the Chief Justice have, in terms of section 13 of the Administrative Court Act [Chapter 7:02], approved the following rules made by the Senior Judge of the Administrative Court:—
