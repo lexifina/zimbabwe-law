@@ -1,0 +1,21 @@
+# Zimbabwe Investment and Development Agency (General) (Amendment) Regulations, 2022 (No. 1)
+
+Source: Veritas, https://www.veritaszim.net/node/5442 (SI 2022-007 Zimbabwe Investment and Development Agency (General) (Amendment) Regulations, 2022 (No. 1).pdf)
+
+| File | Provision |
+| --- | --- |
+| [preamble.md](preamble.md) | Zimbabwe Investment and Development Agency (General) |
+| [sec-001.md](sec-001.md) | 1. These regulations may be cited as the Zimbabwe Investment and Development Agency (General) (Amendment) Regulations, 2022 |
+| [sec-002.md](sec-002.md) | 2. The First Schedule in the Zimbabwe Investment and Development Agency (General) Regulations, 2007, published in Statutory Instrument 160 of 2007 (hereinafter called the "principal regulations") is amended— |
+| [sec-003.md](sec-003.md) | 3. COMPANY INFORMATION: Shareholders' Details State the Names and Resident Status of Shareholders and the Distribution of Shares: |
+| [sec-004.md](sec-004.md) | 4. PROJECT STATUS: |
+| [sec-005.md](sec-005.md) | 5. INDUSTRY ANALYSIS In your view, what is the state of the sector in which you are operating Who are your major competitors in the sector? What is the size of the market and how does the investor intend to maintain/gain market share What are the major challenges you have been facing as a company directly affecting your operations How is the company differentiating its products/services from other players to gain and maintain market share |
+| [sec-006.md](sec-006.md) | 6. SUMMARY OF INVESTMENT MADE TO DATE Source of Funds Projected (US$) Actual (US$) Local Funds Local Assets in Kind -Foreign Exchange Injection: Equity : Loan Capital Equipment in Kind from Abroad Other (Specify) Total |
+| [sec-007.md](sec-007.md) | 7. FUTURE INVESTMENT ROLL OUT PLAN Year 1 Year 2 Year 3 Year 4 Year 5 Beyond Year 5 Source of Funds US$ US$ US$ US$ US$ US$ Local Funds Local Assets in Kind 1 |
+| [sec-008.md](sec-008.md) | 8. PROJECT BENEFITS |
+| [sec-009.md](sec-009.md) | 9. CONSTRAINTS TO INVESTMENT Which have been the most severe constraints faced by your company in effectively implementing your business during the past 2 years? Please rate each of these as listed below. Most severe constraint = 5; least severe constraint = 1. |
+| [sec-010.md](sec-010.md) | 10. CORPORATE SOCIAL RESPONSIBILITY What is your company's Corporate Social Responsibility Framework? ............................................................................................................................ ............................................................................................................................ ............................................................................................................................ ............................................................................................................................ |
+| [sec-011.md](sec-011.md) | 11. Are there any changes to your company's strategic vision since the License was ﬁ rst granted; please elaborate including any reasons for the change? ..................................................................................................................... ..................................................................................................................... ..................................................................................................................... ..................................................................................................................... |
+| [sec-012.md](sec-012.md) | 12. FUTURE PLANS |
+| [sec-013.md](sec-013.md) | 13. Kindly provide any comments in terms of ease of doing business in Zimbabwe, if any… ..................................................................................................................... ..................................................................................................................... ..................................................................................................................... |
+| [sec-014.md](sec-014.md) | 14. DECLARATION I, the undersigned, being duly authorised, hereby certify to the best of my knowledge and belief, that the information contained in this monitoring form is substantially true and correct. |
