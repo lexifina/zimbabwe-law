@@ -1,0 +1,1 @@
+Civil Aviation (Safety Surcharge) Notice, 2022 IT is hereby notiﬁ ed that the Minister of Transport and Infrastructural Development has, in terms of section 59A of the Civil Aviation Act [Chapter 13:16], and after consultation with the Board, made the following notice:—
