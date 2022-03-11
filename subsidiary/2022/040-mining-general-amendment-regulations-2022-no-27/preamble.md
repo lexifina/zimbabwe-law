@@ -1,0 +1,1 @@
+Mining (General) (Amendment) Regulations, 2022 (No. 27) IT is hereby notiﬁ ed that the Minister of Mines and Mining Development has, in terms of section 403 of the Mines and Minerals Act [Chapter 21:05], made following regulations:—
