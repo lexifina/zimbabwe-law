@@ -1,0 +1,1 @@
+Inland Waters Shipping (Amendment) Regulations, 2022 (No. 25) IT is hereby notified that the Minister of Transport and Infrastructural Development, in terms of section 57 of the Inland Waters Shipping Act [Chapter 13:06], has made the following regulations:—
