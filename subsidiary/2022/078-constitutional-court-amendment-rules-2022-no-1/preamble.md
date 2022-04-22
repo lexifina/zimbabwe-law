@@ -1,0 +1,1 @@
+Constitutional Court (Amendment) Rules, 2022 (No. 1) IT is hereby notified that the Minister of Justice, Legal and Parliamentary Affairs has, in terms of section 26(2) of the Constitutional Court Act [Chapter 7:22], approved the following rules made by the Chief Justice:—
