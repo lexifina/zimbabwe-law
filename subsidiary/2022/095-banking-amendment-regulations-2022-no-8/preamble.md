@@ -1,0 +1,1 @@
+Banking (Amendment) Regulations, 2022 (No. 8) IT is hereby notified that the Minister of Finance and Economic Development has, in terms of section 81(1) as read with section 81(5) of the Banking Act [Chapter 24:20] and in consultation with the Reserve Bank of Zimbabwe, made the following regulations:—
