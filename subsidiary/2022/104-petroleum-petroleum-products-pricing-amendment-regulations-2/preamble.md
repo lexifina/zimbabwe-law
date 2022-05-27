@@ -1,0 +1,1 @@
+Petroleum (Petroleum Products Pricing) (Amendment) Regulations, 2022 (No. 2) IT is hereby notified that the Minister of Energy and Power Development has, in terms of section 57 of the Petroleum Act [Chapter 13:22], after consultation with the Authority made the following regulations:—
