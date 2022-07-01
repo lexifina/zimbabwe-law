@@ -1,0 +1,1 @@
+Customs and Excise (Tariff) (Amendment) Notice, 2022 (No. 31) THE Minister of Finance, in terms of section 235 as read together with section 225 of the Customs and Excise Act [Chapter 23:02], hereby makes the following notice—
