@@ -1,0 +1,1 @@
+Supreme Court (Fees) (Civil Cases) (Amendment) Regulations, 2022 (No. 9) IT is hereby notified that the Minister of Justice, Legal and Parliamentary Affairs has, in terms of section 35 of the Supreme Court Act [Chapter 7:13], made the following regulations:—
