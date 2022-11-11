@@ -1,0 +1,1 @@
+[Constitution of Zimbabwe Constitutional Court (Amendment) Rules, 2022 (No. 3) IT is hereby notiﬁ ed that the Minister of Justice, Legal and Parliamentary Affairs has, in terms of section 25 of the Constitutional Court Act [Chapter 7:22] made the following rules:—
