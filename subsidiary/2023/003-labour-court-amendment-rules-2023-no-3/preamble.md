@@ -1,0 +1,1 @@
+Labour Court (Amendment) Rules, 2023 (No. 3) IT is hereby notified that the Minister of Justice, Legal and Parliamentary Affairs and the Chief Justice have, in terms of section 90(4) of the Labour Act [Chapter 28:01], approved the following rules made by the Senior Judge of the Labour Court, in terms of section 90(3) and after consultation with the Chief Justice:—
