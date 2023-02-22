@@ -1,0 +1,1 @@
+Criminal Law (Codification and Reform) (Standard Scale of Fines) Notice, 2023 IT is hereby notified that the Minister of Justice, Legal and Parliamentary Affairs has, in terms of section 280(7) of the Criminal Law (Codification and Reform) Act [Chapter 9:23], made the following notice:—
