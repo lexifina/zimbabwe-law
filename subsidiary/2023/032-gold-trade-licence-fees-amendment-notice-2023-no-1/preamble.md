@@ -1,0 +1,1 @@
+Gold Trade (Licence Fees) (Amendment) Notice, 2023 (No. 1) IT is hereby notified that the Minister of Finance and Economic Development, in terms of section 19 of the Gold Trade Act [Chapter 21:03], made the following regulations:—
