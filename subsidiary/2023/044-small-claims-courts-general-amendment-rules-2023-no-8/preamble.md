@@ -1,0 +1,1 @@
+Small Claims Courts (General) (Amendment) Rules, 2023 (No. 8) IT is hereby notified that the Minister of Justice, Legal and Parliamentary Affairs has, in terms of section 11(3) of the Small Claims Courts Act [Chapter 7:12], and after consultation with the Chief Justice, made the following rules:—
