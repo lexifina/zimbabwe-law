@@ -1,0 +1,1 @@
+Magistrates Court (Civil Jurisdiction) (Monetary Limits) Rules, 2023 IT is hereby notified that the Minister of Justice, Legal and Parliamentary Affairs has, in terms of section 73 of the Magistrates Court Act [Chapter 7:10], made the following rules:—
