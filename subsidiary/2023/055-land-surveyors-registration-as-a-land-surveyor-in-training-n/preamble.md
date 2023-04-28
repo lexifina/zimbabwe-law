@@ -1,0 +1,1 @@
+Land Surveyors (Registration as a Land Surveyor in Training) Notice, 2023 IT is hereby notiﬁ ed that the Minister of Lands, Agriculture, Fisheries, Water and Rural Development, in terms of section 18 of the Land Surveyors Act [Chapter 27:06], made the following notice:—
