@@ -1,0 +1,1 @@
+Value Added Tax (General) (Amendment) Regulations, 2023 (No. 61) THE Minister of Finance and Economic Development, in terms of section 78 of the Value Added Tax Act [Chapter 23:12], hereby makes the following notice:—
