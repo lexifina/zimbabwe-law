@@ -1,0 +1,1 @@
+National Social Security Authority (Pension and Other Beneﬁ ts Scheme) (Rates and Beneﬁ ts) Notice, 2023 (No. 32) IT is hereby notiﬁ ed that the Minister of Public Service, Labour and Social Welfare has, in terms of section 3 of the National Social Security Authority Act [Chapter 17:04], made the following notice:—
