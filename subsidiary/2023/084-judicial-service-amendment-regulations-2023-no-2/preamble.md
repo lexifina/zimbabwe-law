@@ -1,0 +1,1 @@
+Judicial Service (Amendment) Regulations, 2023 (No. 2) IT is hereby notified that the Judicial Service Commission has, in terms of section 5(1) of the Judicial Service Act [Chapter 7:18], made the following regulations with the concurrence of the Minister of Justice, Legal and Parliamentary Affairs:—
