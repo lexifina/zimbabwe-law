@@ -1,0 +1,1 @@
+Companies and Other Business Entities (Fees) (Amendment) Regulations, 2023 (No. 2) IT is hereby notified that the Minister of Justice, Legal and Parliamentary Affairs has, in terms of section 301(1)(a) of the Companies and Other Business Entities Act [Chapter 24:31], made the following regulations:—
