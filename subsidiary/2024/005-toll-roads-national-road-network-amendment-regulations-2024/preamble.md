@@ -1,0 +1,1 @@
+Toll Roads (National Road Network) (Amendment) Regulations, 2024 (No. 16) IT is hereby notified that the Minister of Transport and Infrastructural Development, in terms of section 6 of the Toll Roads Act [Chapter 13:13], has made the following regulations:—
