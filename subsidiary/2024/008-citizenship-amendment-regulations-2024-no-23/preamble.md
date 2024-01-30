@@ -1,0 +1,1 @@
+Citizenship (Amendment) Regulations, 2024 (No. 23) IT is hereby notified that the Minister of Home Affairs and Cultural Heritage has, in terms of section 22 of the Citizenship of Zimbabwe Act [Chapter 4:01], made the following regulations:—
