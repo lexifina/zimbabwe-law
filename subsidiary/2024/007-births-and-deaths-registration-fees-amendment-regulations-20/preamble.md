@@ -1,0 +1,1 @@
+Births and Deaths Registration (Fees) (Amendment) Regulations, 2024 (No. 17) IT is hereby notified that the Minister of Home Affairs and Cultural Heritage has, in terms of section 26 of the Births and Deaths Registration Act [Chapter 5:02], made the following regulations:—
