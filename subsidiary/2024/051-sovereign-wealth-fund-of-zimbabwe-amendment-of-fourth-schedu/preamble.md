@@ -1,0 +1,1 @@
+Sovereign Wealth Fund of Zimbabwe (Amendment of Fourth Schedule) Notice, 2024 HIS Excellency the President in terms of section 14(6) of Sovereign Wealth Fund of Zimbabwe Act [Chapter 22:20] (No. 7 of 2014), and after consulting the Mutapa Investment Fund Board, makes the following notice:—
