@@ -1,0 +1,1 @@
+Private Investigators and Security Guards (General) (Amendment) Regulations, 2024 (No. 4) IT is hereby notified that the Minister of Home Affairs and Cultural Heritage, in terms of section 26 of the Private Investigations and Security Guards (Control) Act [Chapter 27:10], has made the following regulations:—
