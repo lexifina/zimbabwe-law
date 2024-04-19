@@ -1,0 +1,1 @@
+Commercial Premises (Rent)(Amendment) Notice, 2024 (No. 6) IT is hereby notified that the Minister of Industry and Commerce, in terms of section 5 of the Commercial Premises (Lease Control) Act, made the following notice:—
