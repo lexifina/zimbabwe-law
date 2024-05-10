@@ -1,0 +1,2 @@
+[CONSTITUTION Assignment of Functions (Minister of Home Affairs and Cultural Heritage) (Amendment) Notice, 2024 (No. 1) THE Assignment of Functions Minister of Home Affairs and Cultural Heritage Notice, 2023, published in Statutory Instrument 201 of 2023, is amended by the inclusion of the following item in the Schedule thereto:
+National Heroes Act [Chapter 10:16] (Co-administered with the Minister of Veterans of the Liberation Struggle Affairs).
