@@ -1,0 +1,2 @@
+[CONSTITUTION Assignment of Functions (His Excellency the President of the Republic of Zimbabwe) (Amendment) Notice, 2024 (No. 2) THE Assignment of Functions (His Excellency the President of the Republic of Zimbabwe) Notice, 2023, published in Statutory Instrument 189 of 2023, is amended by the inclusion of the following items in the Schedule thereto:
+Industrial Development Corporation Act [Chapter 14:10] People's Own Savings Bank Act [Chapter 24:22] (Act No. 18 of 1999)
