@@ -1,0 +1,5 @@
+[CONSTITUTION Assignment of Functions (Minister of Lands, Agriculture, Fisheries, Water and Rural Development) (Amendment) Notice, 2024 (No. 1) THE Assignment of Functions Minister of Lands, Agriculture, Fisheries, Water and Rural Development Notice, 2023, published in Statutory Instrument 203 of 2023, is amended by the—
+(a) deletion of the following items in the Schedule thereto:
+Meteorological Services Act [Chapter 13:21] (Act No. 8 of 2003) Electricity Act [Chapter 13:19] (Act No. 4 of 2002) Energy Regulatory Authority Act [Chapter 13:23] (Act. No. 2 of 2011) Mozambique-Feruka Pipeline Act [Chapter 13:07] Pipelines Act [Chapter 13:08] Rural Electrification Fund Act [Chapter 13:20] (Act No. 3 of 2002) Zambezi River Authority Act [Chapter 20:23] (jointly administered with the Minister of Home Affairs and Cultural Heritage) and
+(b) inclusion of the following item in the Schedule thereto:
+Sugar Production Control Act [Chapter 18:19] (Co-administered with the Minister of Industry and Commerce)
