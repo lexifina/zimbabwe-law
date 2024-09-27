@@ -1,0 +1,1 @@
+Customs and Excise (Designation of Foreign Currency Dutiable Goods) (Amendment) Notice, 2024 (No. 6) IT is hereby notified that the Minister of Finance, Economic Development and Investment Promotion has, in terms of section 115(3) of the Customs and Excise Act [Chapter 23:02], made the following notice:—
