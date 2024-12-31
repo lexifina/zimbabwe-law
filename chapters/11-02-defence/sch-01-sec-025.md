@@ -1,0 +1,3 @@
+# 25. Hazarding of and interference with aircraft, vehicles, vessels or other property of State
+(1) Any member who wilfully or negligently causes or allows any aircraft or vessel of the State to be hazarded, stranded or wrecked shall be guilty of an offence and liable to imprisonment or any lesser punishment.
+(2) Any member who, in circumstances not amounting to any offence in terms of any other provision of this Schedule, contrary to his duty and without authority, alters, adjusts or interferes with any aircraft, motor vehicle, vessel, weapon, machine, instrument or other equipment of the State or any part or accessory thereof, shall be guilty of an offence and liable to imprisonment for a period not exceeding two years or any lesser punishment.
