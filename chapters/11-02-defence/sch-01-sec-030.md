@@ -1,0 +1,2 @@
+# 30. Making of false statements on attestation
+Any person who, when being attested in the Defence Forces, knowingly gives a false answer to any question contained in the attestation paper shall, if he is thereafter duly so attested, be guilty of an offence and liable to a fine not exceeding one hundred dollars or, in default of payment, to imprisonment for a period not exceeding three months or to any lesser punishment.
