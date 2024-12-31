@@ -1,0 +1,6 @@
+# 5. Procedure of Board of Management
+(1) The quorum of the Board of Management shall be five.
+(2) At all meetings of the Board of Management the chairman or, in his absence, a deputy chairman shall preside.
+(3) All questions coming or arising before a meeting of the Board of Management shall be decided by a majority of the members present and voting thereon at that meeting of the Board of Management and, in the case of an equality of votes, the person presiding at the meeting shall have a second or casting vote.
+(4) If a member of the Board of Management is or becomes the holder of, or tenders for, any contract for the supply of materials to, or the execution of work for, the Former Undertaking or is or becomes concerned in the management of any company holding or tendering for such a contract as aforesaid or is interested, directly or indirectly, in any company or partnership making any application to the Board of Management, he shall forthwith make full disclosure of the facts to the Board of Management and shall not take part in the consideration or discussion of any question with respect to such contract or such application or vote thereon.
+(5) Subject to the provisions of this paragraph, the Board of Management may make standing orders for the regulation of its proceedings and business and may vary, suspend or revoke any such order.

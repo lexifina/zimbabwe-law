@@ -1,0 +1,8 @@
+# 8. Accounts and audit
+(1) The Board of Management shall cause proper accounts and other records in relation thereto to be kept and shall cause to be prepared in respect of each financial year a statement of accounts in such form as the Board of Management may direct.
+(2) The accounts of the Former Undertaking shall be audited by an auditor or auditors to be appointed from time to time by the Board of Management.
+(3) The auditors referred to in subparagraph (2) shall make a report to the Board of Management on the accounts examined by them and on the statement of accounts prepared for the financial year and the report shall state—
+(a) whether or not they have obtained all the information and explanations which they have required; and
+(b) whether in their opinion the balance sheet contained in such statement of accounts is properly drawn up so as to exhibit a true and fair view of the state of the affairs of the Former Undertaking to the best of their information and the explanations given to them and as shown by the books of the Former Undertaking.
+(4) Every auditor of the Former Undertaking shall have a right of access at all times to the books and accounts and vouchers of the Former Undertaking and shall be entitled to require from the members of the Board of Management and officers of the Former Undertaking such information and explanations as may be necessary for the performance of the duties of the auditors.
+(5) In addition to making their report to the Board of Management the auditors shall be entitled to make to the Higher Authority any statement or explanations which they desire with respect to the accounts of the Former Undertaking which they have examined.
