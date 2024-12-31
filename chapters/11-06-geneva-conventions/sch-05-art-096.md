@@ -1,0 +1,3 @@
+# Article 96 — Labour detachments
+All labour detachments shall remain part of and dependent upon a place of internment. The competent authorities of the Detaining Power and the commandant of a place of internment shall be responsible for the observance in a labour detachment of the provisions of the present Convention. The commandant shall keep an up-to-date list of the labour detachments subordinate to him and shall communicate it to the delegates of the Protecting Power, of the International Committee of the Red Cross and of other humanitarian organisations who may visit the places of internment.
+Chapter VI - Personal property and financial resources
