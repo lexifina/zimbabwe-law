@@ -1,0 +1,2 @@
+# Long title
+AN ACT to enable effect to be given within Zimbabwe to the four Conventions signed at Geneva on the 12th August, 1949, dealing respectively with wounded and sick members of the armed forces in the field, with wounded, sick and shipwrecked members of the armed forces at sea, with treatment of prisoners of war and with protection of civilian persons in time of war; and to provide for matters incidental to or connected with the foregoing.
