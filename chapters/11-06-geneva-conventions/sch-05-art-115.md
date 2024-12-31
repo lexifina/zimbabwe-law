@@ -1,0 +1,2 @@
+# Article 115 — Facilities for preparation and conduct of cases
+In all cases where an internee is a party to proceedings in any court, the Detaining Power shall, if he so requests, cause the court to be informed of his detention and shall, within legal limits, ensure that all necessary steps are taken to prevent him from being in any way prejudiced, by reason of his interment, as regards the preparation and conduct of his case or as regards the execution of any judgment of the court.
