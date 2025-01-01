@@ -1,0 +1,2 @@
+# 67A. When police officer or constabulary member deemed to be acting in execution of duty
+A police officer, or a constabulary member of the Police Force, who in good faith performs any act in accordance with or in the enforcement of any provision purporting to be an enactment of a competent legislative authority shall, notwithstanding any irregularity in the enactment of or defect in that provision or want of jurisdiction on the part of the legislative authority, be deemed to be acting in the execution of his duty.
