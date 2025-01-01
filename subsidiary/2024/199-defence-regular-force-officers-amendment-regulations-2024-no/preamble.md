@@ -1,0 +1,1 @@
+Defence (Regular Force) (Officers) (Amendment) Regulations, 2024 (No. 5) IT is hereby notified that the Minister of Defence, in terms of section 113 of the Defence Act [Chapter 11:02], and after consultation with the Defence Forces Service Commission, has made the following regulations:-
