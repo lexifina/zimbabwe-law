@@ -1,0 +1,1 @@
+Public Service (Amendment) Regulations, 2024 (No. 3) IT is hereby notified that the Public Service Commission, in terms of section 31 of the Public Service Act [Chapter 16:04] and with the concurrence of the Minister of Finance, Economic Development and Investment Promotion and the Minister of Public Service, Labour and Social Welfare, has made the following regulations:—
