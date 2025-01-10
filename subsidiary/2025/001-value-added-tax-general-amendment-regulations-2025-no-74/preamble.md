@@ -1,0 +1,1 @@
+Value Added Tax (General) (Amendment) Regulations, 2025 (No. 74) IT is hereby notified that the Minister of Finance, Economic Development and Investment Promotion, in terms of section 78 of the Value Added Tax Act [Chapter 23:12], has made the following regulations:—
