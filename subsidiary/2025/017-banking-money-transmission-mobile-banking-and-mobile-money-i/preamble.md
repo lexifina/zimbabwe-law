@@ -1,0 +1,1 @@
+Banking (Money Transmission, Mobile Banking and Mobile Money Interoperability) (Amendment) Regulations, 2025 (No. 1) IT is hereby notified that the Minister of Finance, Economic Development and Investment Promotion has, in terms of section 81 of the Banking Act [Chapter 24:20], made the following regulations:—
