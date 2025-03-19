@@ -1,0 +1,1 @@
+[CAP 23:01 Capital Gains Tax (Rate of Interest) Notice, 2025 IT is hereby notified that the Minister of Finance, Economic Development and Investment Promotion, in terms of sections 22I and 26 of the Capital Gains Tax Act [Chapter 23:01], hereby makes the following notice—
