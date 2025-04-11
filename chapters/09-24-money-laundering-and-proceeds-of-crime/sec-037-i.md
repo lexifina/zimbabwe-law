@@ -1,0 +1,4 @@
+# 37I. Interim freezing of property in connection with unexplained wealth orders
+(1) At the same time and before the same court that an application for an unexplained wealth order is made under section 37B, the applicant enforcement authority may apply for an interim freezing order in respect of all or part of the property that is the subject of the unexplained wealth order applied for.
+(2) The High Court may make an interim freezing order in respect of the property if the court considers it necessary to do so for the purposes of avoiding the risk of any confiscation order, benefit recovery order, civil forfeiture order or property seizure order that might subsequently be obtained being frustrated.
+(3) An interim freezing order is an order that prohibits the respondent to the unexplained wealth order, and any other person with an interest in the property, from in any way dealing with the property (subject to any exclusions under section 37K).
