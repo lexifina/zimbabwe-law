@@ -1,0 +1,12 @@
+# 37E. Effect of order: cases of compliance or purported compliance
+(1) This section applies in a case where, before the end of the response period (as defined by section 37B(6)), the respondent complies, or purports to comply, with the requirements imposed by an unexplained wealth order in respect of any property in relation to which the order is made.
+(2) If an interim freezing order has effect in relation to the property (see section 37I), the enforcement authority must determine what enforcement or investigatory proceedings, if any, it considers ought to be taken in relation to the property.
+(3) A determination under subsection (2) must be made within the period of sixty days starting with the day of compliance.
+(4) If the determination under subsection (2) is that no further enforcement or investigatory proceedings ought to be taken in relation to the property, the enforcement authority must notify the High Court of that fact as soon as reasonably practicable (and in any event before the end of the sixty-day period mentioned in subsection (3)).
+(5) If there is no interim freezing order in effect in relation to the property, the enforcement authority may (at any time) determine what, if any, enforcement or investigatory proceedings it considers ought to be taken in relation to the property.
+(6) A determination under this section to take no further enforcement or investigatory proceedings in relation to any property does not prevent such proceedings being taken subsequently (whether as a result of new information or otherwise, and whether or not by the same enforcement authority) in relation to the property.
+(7) For the purposes of this section—
+(a) the respondent complies with the requirements imposed by an unexplained wealth order only if all of the requirements are complied with; and
+(b) references to the day of compliance are to the day on which the requirements imposed by the order are complied with (or, if the requirements are complied with over more than one day, the last of those days); and
+(c) where an order requires the sending of information in writing to, or the production of documents at, an address specified in the order, compliance with the order (so far as relating to that requirement) occurs when the written information is received, or the documents are produced, at that address;
+and in paragraphs (a) to (c) references to compliance include purported compliance.
