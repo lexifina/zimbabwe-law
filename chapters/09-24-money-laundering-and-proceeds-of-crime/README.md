@@ -1,6 +1,6 @@
 # Money Laundering and Proceeds of Crime Act [Chapter 9:24]
 
-Source: ZimLII, https://zimlii.org/akn/zw/act/2013/4/eng@2016-12-31 (read from the Internet Archive copy https://web.archive.org/web/20210927155451id_/https://zimlii.org/akn/zw/act/2013/4/eng@2016-12-31); Act 4 of 2013.
+Source: ZimLII, https://zimlii.org/akn/zw/act/2013/4/eng@2025-04-11 (read from the Internet Archive copy https://web.archive.org/web/20250615024129id_/https://zimlii.org/akn/zw/act/2013/4/eng@2025-04-11); Act 4 of 2013.
 
 | File | Provision |
 | --- | --- |
@@ -12,12 +12,24 @@ Source: ZimLII, https://zimlii.org/akn/zw/act/2013/4/eng@2016-12-31 (read from t
 | [sec-004.md](sec-004.md) | 4. Power of Director to issue directives for purposes of this Act |
 | [sec-005.md](sec-005.md) | 5. Directives may specify civil infringements and impose civil penalties and other sanctions |
 | [sec-006.md](sec-006.md) | 6. Enforcement of civil penalties and accounting for proceeds thereof |
+| [sec-006-a.md](sec-006-a.md) | 6A. Establishment, composition and location of Financial Intelligence Unit |
+| [sec-006-b.md](sec-006-b.md) | 6B. Functions of Unit |
+| [sec-006-c.md](sec-006-c.md) | 6C. Further provisions on the Director-General, staff, agents and inspectors of Unit |
+| [sec-006-d.md](sec-006-d.md) | 6D. Inspectors and their powers |
+| [sec-006-e.md](sec-006-e.md) | 6E. Unit to have access to information |
+| [sec-006-f.md](sec-006-f.md) | 6F. Confidentiality |
+| [sec-006-g.md](sec-006-g.md) | 6G. Reports of Unit |
 | [sec-007.md](sec-007.md) | 7. Interpretation in Part I of Chapter II |
 | [sec-008.md](sec-008.md) | 8. Money laundering offences |
 | [sec-009.md](sec-009.md) | 9. Terrorist financing offences |
+| [sec-009-a.md](sec-009-a.md) | 9A. Financing or partaking in the proliferation or use of weapons of mass destruction |
 | [sec-010.md](sec-010.md) | 10. Interpretation in Part II of Chapter II |
 | [sec-011.md](sec-011.md) | 11. Obligation to disclose physical cross-border transportation of currency, bearer negotiable instruments and precious metals or stones |
 | [sec-012.md](sec-012.md) | 12. Seizure, detention and forfeiture of currency, bearer negotiable instruments and precious metals or stones |
+| [sec-012-a.md](sec-012-a.md) | 12A. National money laundering and terrorist financing risk assessment and risk mitigation |
+| [sec-012-b.md](sec-012-b.md) | 12B. Assessing risks and implementing risk-based approach by financial institutions and designated non-financial businesses and professions |
+| [sec-012-c.md](sec-012-c.md) | 12C. Establishment of National Anti-Money Laundering Advisory Committee |
+| [sec-012-d.md](sec-012-d.md) | 12D. Establishment of National Taskforce on Anti-Money Laundering, and combating of Financing of Terrorism and Proliferation Financing |
 | [sec-013.md](sec-013.md) | 13. Interpretation in Part I of Chapter III |
 | [sec-014.md](sec-014.md) | 14. Anonymous accounts and shell banks prohibited |
 | [sec-015.md](sec-015.md) | 15. Customer identification requirements |
@@ -32,17 +44,34 @@ Source: ZimLII, https://zimlii.org/akn/zw/act/2013/4/eng@2016-12-31 (read from t
 | [sec-024.md](sec-024.md) | 24. Record-keeping |
 | [sec-025.md](sec-025.md) | 25. Internal programmes to combat money laundering and financing of terrorism |
 | [sec-026.md](sec-026.md) | 26. Ongoing due diligence and special monitoring of certain transactions |
+| [sec-026-a.md](sec-026-a.md) | 26A. Higher risk countries |
 | [sec-027.md](sec-027.md) | 27. Obligations regarding wire transfers |
 | [sec-028.md](sec-028.md) | 28. Failure to comply with Part II of Chapter III |
-| [sec-029.md](sec-029.md) | 29. Compliance with obligations under Parts I and II by foreign subsidiaries and branches of financial institutions |
+| [sec-029.md](sec-029.md) | 29. *** |
 | [sec-030.md](sec-030.md) | 30. Obligation to report suspicious transactions |
 | [sec-031.md](sec-031.md) | 31. Inapplicability of confidentiality provisions and prohibition against tipping-off |
 | [sec-032.md](sec-032.md) | 32. Protection of identity of persons and information relating to suspicious transaction reports |
 | [sec-033.md](sec-033.md) | 33. Exemption from liability for good faith reporting of suspicious transactions |
 | [sec-034.md](sec-034.md) | 34. Failure to comply with Part III of Chapter III |
-| [sec-035.md](sec-035.md) | 35. Action regarding reports and other information received by unit |
-| [sec-036.md](sec-036.md) | 36. Access to information |
+| [sec-035.md](sec-035.md) | 35. *** |
+| [sec-036.md](sec-036.md) | 36. *** |
 | [sec-037.md](sec-037.md) | 37. Sharing information with foreign counterpart agencies |
+| [sec-037-a.md](sec-037-a.md) | 37A. Interpretation in Chapter IIIA |
+| [sec-037-b.md](sec-037-b.md) | 37B. Unexplained wealth orders |
+| [sec-037-c.md](sec-037-c.md) | 37C. Requirements for making of unexplained wealth order |
+| [sec-037-d.md](sec-037-d.md) | 37D. Effect of order, cases of non-compliance |
+| [sec-037-e.md](sec-037-e.md) | 37E. Effect of order: cases of compliance or purported compliance |
+| [sec-037-f.md](sec-037-f.md) | 37F. Making false or misleading statements in response to unexplained wealth order |
+| [sec-037-g.md](sec-037-g.md) | 37G. Uses in criminal proceedings of statements in response to unexplained wealth order |
+| [sec-037-h.md](sec-037-h.md) | 37H. Disclosure of information, copying of documents, etc |
+| [sec-037-i.md](sec-037-i.md) | 37I. Interim freezing of property in connection with unexplained wealth orders |
+| [sec-037-j.md](sec-037-j.md) | 37J. Variation and discharge of interim freezing order |
+| [sec-037-k.md](sec-037-k.md) | 37K. Exclusions |
+| [sec-037-l.md](sec-037-l.md) | 37L. Restrictions on proceedings and remedies |
+| [sec-037-m.md](sec-037-m.md) | 37M. Receivers in connection with interim freezing orders |
+| [sec-037-n.md](sec-037-n.md) | 37N. Powers of receivers appointed under section 37M |
+| [sec-037-o.md](sec-037-o.md) | 37O. Supervision of section 37M receiver and variations |
+| [sec-037-p.md](sec-037-p.md) | 37P. Compensation |
 | [sec-038.md](sec-038.md) | 38. Application of Chapter IV |
 | [sec-039.md](sec-039.md) | 39. Interpretation in Chapter IV |
 | [sec-040.md](sec-040.md) | 40. Application for interdict |
@@ -106,6 +135,14 @@ Source: ZimLII, https://zimlii.org/akn/zw/act/2013/4/eng@2016-12-31 (read from t
 | [sec-098.md](sec-098.md) | 98. Administration and investment of Recovered Assets Fund |
 | [sec-099.md](sec-099.md) | 99. Financial year, accounts and audit of Recovered Assets Fund |
 | [sec-100.md](sec-100.md) | 100. Occasional, periodic and annual reports relating to Recovered Assets Fund |
+| [sec-100-a.md](sec-100-a.md) | 100A. Asset Management Unit |
+| [sec-100-b.md](sec-100-b.md) | 100B. Functions and powers of AMU |
+| [sec-100-c.md](sec-100-c.md) | 100C. Further provisions on staff and agents of AMU and their remuneration |
+| [sec-100-d.md](sec-100-d.md) | 100D. Inspectors and their powers |
+| [sec-100-e.md](sec-100-e.md) | 100E. Recovery of unsecured property for which AMU is receiver or trustee under this Act |
+| [sec-100-f.md](sec-100-f.md) | 100F. AMU to have access to information |
+| [sec-100-g.md](sec-100-g.md) | 100G. Confidentiality |
+| [sec-100-h.md](sec-100-h.md) | 100H. Reports of AMU |
 | [sec-101.md](sec-101.md) | 101. Designation of non-financial businesses and professions and transactions |
 | [sec-102.md](sec-102.md) | 102. Amendment or substitution of First and Second Schedules |
 | [sec-103.md](sec-103.md) | 103. Regulations |
