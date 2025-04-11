@@ -1,0 +1,12 @@
+# 37J. Variation and discharge of interim freezing order
+(1) The High Court may at any time vary or discharge an interim freezing order but, before exercising such power, the court must (as well as giving the parties to the proceedings an opportunity to be heard) give such an opportunity to any person who may be affected by its decision.
+(2) Any person subjected to an interim freezing order may at any time apply to the High Court that issued the order to set it aside on good cause shown.
+(3) The High Court must discharge an interim freezing order, so far as it has effect in relation to any property, in each of the following cases ((a), (b) or (c))—
+(a) at the end of a period of forty-eight hours (beginning with the day after the day with which the sixty-day period mentioned in section 37E(3) ends, but not including any public holiday), in a case where—
+(i) the respondent complies, or purports to comply, with the requirements imposed by an unexplained wealth order before the end of the response period; and
+(ii) proceedings under Chapter IV ("Conviction-based Confiscation and Benefit Recovery Orders and Investigative Powers Appurtenant Thereto") or Chapter V ("Civil Forfeiture of Tainted and Terrorist Property") have not been commenced before the end of the said forty-eight hour period in relation to the property concerned;
+or
+(b) proceedings under Chapter IV ("Conviction-based Confiscation and Benefit Recovery Orders and Investigative Powers Appurtenant Thereto") or Chapter V ("Civil Forfeiture of Tainted and Terrorist Property") have been commenced before the end of a period of forty-eight hours after the day on which the sixty-day period mentioned in section 37E(3) ends (but not including any public holiday) and the proceedings (including any on appeal) have been determined or otherwise disposed of; or
+(c) the court has received a notification in relation to the property concerned under section 37E(4) (notification from enforcement authority of no further proceedings).
+(3) Section 37E(7) applies for the purposes of subsection (2)(a) or (b) in determining whether a person complies, or purports to comply, with the requirements imposed by an unexplained wealth order and when such compliance, or purported compliance, takes place.
+(4) Before exercising power under this section to vary or discharge an interim freezing order, the High Court must (as well as giving the parties to the proceedings an opportunity to be heard) give such an opportunity to any person who may be affected by its decision.
