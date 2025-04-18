@@ -1,0 +1,1 @@
+Trade Marks (Amendment) Regulations, 2025 (No. 6) IT is hereby notified that the Minister of Justice, Legal and Parliamentary Affairs has, in terms of section 104 of the Trade Marks Act [Chapter 26:04], made the following regulations:—
