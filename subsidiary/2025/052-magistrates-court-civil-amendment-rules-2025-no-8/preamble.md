@@ -1,0 +1,1 @@
+Magistrates Court (Civil) (Amendment) Rules, 2025 (No. 8) IT is hereby notified that the Minister of Justice, Legal and Parliamentary Affairs has, in terms of section 73 of the Magistrates Court Act [Chapter 7:10], made the following rules:—
