@@ -1,0 +1,1 @@
+Architects (Amendment) Regulations, 2025 (No. 1) IT is hereby notified that the Minister of Local Government and Public Works in consultation with the Architects Council has, in terms of section 41(3) of the Architects Act [Chapter 27:01] amended the Second Schedule to the Architects Act [Chapter 27:01] as follows:—
