@@ -1,0 +1,8 @@
+[CAP 28:01 Collective Bargaining Agreement: Food and Allied Industries:
+Sugar Refining Sub-sector Undertaking IT is hereby notified, in terms of section 80 of the Labour Act
+[Chapter 28:01], that the Minister has approved the publication of the Collective Bargaining Agreement set out in the Schedule which amends the agreement published in Statutory Instrument 335 of 1996.
+Schedule NATIONAL EMPLOYMENT COUNCIL: FOOD AND ALLIED
+INDUSTRIES COLLECTIVE BARGAINING AGREEMENT: FOOD AND ALLIED INDUSTRIES (SUGAR REFINING INDUSTRY SUB-SECTOR UNDERTAKING) Made and entered into in accordance with the provisions of the Labour Act [Chapter 28:01] between the Employers' Association of the Sugar Refining Industry hereinafter referred as "the employers" or the "employers' organization of the one part, and the Sugar Refining Industry Workers' Union hereinafter referred to as "the employees" of the other part, being parties to the National Employment Council: Food and Allied Industries (Zimbabwe Sugar Refining Industry Sub-sector) of the Council which has been duly registered in terms of section 59 of the Labour Act [Chapter 28:01].
+Whereas in terms of section 79 of the Labour Act [Chapter 28:01], the National Employment Council: Food and Allied Industries has submitted to the Registrar, for registration of a Collective Bargaining Agreement for the Food and Allied Industries (Sugar Refining Industry Sub-sector) of the Council which has been duly registered in terms of section 59 of the Labour Act [Chapter 28:01].
+Now, therefore, in terms of section 79 of the Act, the Minister of Public Service, Labour and Social Welfare, hereby publishes the said Collective Bargaining Agreement.
+ARRANGEMENT OF SECTIONS Section
