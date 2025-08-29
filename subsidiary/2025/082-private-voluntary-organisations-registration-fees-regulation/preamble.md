@@ -1,0 +1,1 @@
+Private Voluntary Organisations (Registration) Fees Regulations, IT is hereby notified that the Minister of Public Service, Labour and Social Welfare has, in terms of section 28 of the Private Voluntary Organisations Act [Chapter 17:05], made the following regulations:—
