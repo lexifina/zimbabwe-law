@@ -1,0 +1,1 @@
+Broadcasting (Listener's Licences) (Fees) (Amendment) Regulations, 2025 (No. 5) IT is hereby notified that the Minister of Information, Publicity and Broadcasting Services has, in terms of section 38B (2) of the Broadcasting Services Act [Chapter 12:06], made the following regulations:—
