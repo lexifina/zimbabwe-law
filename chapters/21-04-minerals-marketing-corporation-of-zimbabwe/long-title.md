@@ -1,0 +1,2 @@
+# Long title
+AN ACT to establish the Minerals Marketing Corporation of Zimbabwe and to provide for the functions, powers and duties thereof; to provide for the constitution, functions, powers and duties of the Minerals Marketing Board; to provide for the control and regulation of the export, sale and stockpiling of minerals; and to provide for matters incidental to or connected with the foregoing.
