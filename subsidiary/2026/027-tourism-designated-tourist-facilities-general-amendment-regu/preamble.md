@@ -1,0 +1,1 @@
+[CAP 14:20 Tourism (Designated Tourist Facilities) (General)(Amendment) Regulations, 2026 (No. 6) IT is hereby notified that the Minister of Tourism and Hospitality Industry has, in terms of section 57 of the Tourism Act [Chapter 14:20], made the following regulations:—
