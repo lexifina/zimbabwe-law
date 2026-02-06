@@ -1,0 +1,1 @@
+Zimbabwe Investment and Development Agency (Special Economic Zones) (Amendment) Regulations, 2026 (No. 1) IT is hereby notified that His Excellency the President, in terms of section 46 of the Zimbabwe Investment and Development Agency Act [Chapter 14:38], has made the following regulations—
