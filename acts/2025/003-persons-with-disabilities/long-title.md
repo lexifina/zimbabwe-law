@@ -1,0 +1,2 @@
+# Long title
+To provide for the promotion and protection of the rights and freedoms of persons with disabilities in accordance with the Constitution of Zimbabwe and the United Nations Convention on the Rights of Persons with Disabilities; to provide for the establishment of a Board for Persons with Disabilities; to repeal the Disabled Persons Act; and to provide for matters connected with or incidental to the foregoing.
