@@ -1,0 +1,1 @@
+Insurance (Amendment) Regulations, 2026 (No. 29) IT is hereby notified that the Minister of Finance, Economic Development and Investment Promotion, in terms of section 89 of the Insurance Act [Chapter 24:07], has made the following regulations—
