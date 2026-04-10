@@ -1,0 +1,1 @@
+Minimum Service Delivery Standards Indicators for Local Authorities (Amendment) Regulations, 2026 (No. 1) IT is hereby notified that the Minister responsible for Local Government has, in terms section 234(1)(h) of the Urban Councils Act [Chapter 29:15] and section 159(1) of the Rural District Councils Act [Chapter 29:13] made the following regulations:—
