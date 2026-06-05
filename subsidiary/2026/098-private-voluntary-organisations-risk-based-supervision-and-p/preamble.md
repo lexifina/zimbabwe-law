@@ -1,0 +1,2 @@
+Private Voluntary Organisations (Risk-Based Supervision and Protection from Terrorist Financing Abuse) Regulations, 2026 IT is hereby notified that the Minister of Public Service, Labour and Social Welfare in terms of section 28 as read with section 22(5) and (6) of the Private Voluntary Organisations Act [Chapter 17:05], has made the following regulations:—
+ARRANGEMENT OF SECTIONS PART I Preliminary Section
