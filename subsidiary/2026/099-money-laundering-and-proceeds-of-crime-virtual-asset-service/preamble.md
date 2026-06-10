@@ -1,0 +1,2 @@
+Money Laundering and Proceeds of Crime (Virtual Asset Service Providers Registration) Regulations, 2026 IT is hereby notified that the Minister of Finance, Economic Development and Investment Promotion has, in terms of section 103 as read with section 3A(1)(a) of the Money Laundering and Proceeds of Crime Act [Chapter 9:24], made the following regulations:—
+ARRANGEMENT OF SECTIONS PART I Preliminary Section
