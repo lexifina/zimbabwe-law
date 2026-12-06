@@ -24,6 +24,8 @@ repeats; `In-force-basis:` says where that day comes from:
 - `own-commencement`: a statutory instrument that names the day it comes into operation;
 - `gazette-date`: a statutory instrument that names no day, in force on the day of the Gazette that published it
   (Interpretation Act [Chapter 1:01]); one that commences "on a date to be fixed" is held;
+- `zimlii-expression-date`: a consolidated Act from ZimLII, dated the day of the ZimLII point in time (expression) it reproduces; read from the Internet Archive's copy of the ZimLII page, as zimlii.org refuses this publisher's requests;
+- `title-as-at`, `own-commencement` and `last-amending-act-commencement` also date Veritas consolidations of Chapters: the day in the title, the commencement in the publisher's head when it lists no amending Act, or the commencement of the last amending Act it lists (from the Acts tables, that Act's own Veritas head, its Gazette day when it provides no other, or the ZimLII point in time it made);
 - the Constitution and the acts from ZimLII keep the dates given in their commits (see README.md).
 
 Versions with no reliable date are held back, not dated by guess. No date in this repository is the day we
