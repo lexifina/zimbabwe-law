@@ -69,6 +69,6 @@
   "ZimLII's terms of use (s. 4) prohibit scraping and bulk downloading; per the user's decision of 2026-10-28 (\"scraping wayback is fair game, dont overdo it, we need this data and it is legal\") only archived copies (Internet Archive id_ captures, Common Crawl) are read, only for the acts built, and the repository stays private. Content licence: CC BY-NC 4.0, crediting ZimLII (terms s. 9)."
  ],
  "ai_use": [
-  "Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote the configuration and wrappers and chose the acts; the shared Peachjam adapter does the parsing. No model wrote, summarised or transformed legal text."
+  "An AI model wrote the configuration and wrappers and chose the acts; the shared Peachjam adapter does the parsing. No model wrote, summarised or transformed legal text."
  ]
 }

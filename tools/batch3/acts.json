@@ -102,6 +102,6 @@
   "The acts in this part name ZimLII as their own publisher: the country publisher is Veritas, the source of the Constitution."
  ],
  "ai_use": [
-  "Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote the configuration and wrappers and chose the acts; the shared Peachjam adapter does the parsing. No model wrote, summarised or transformed legal text."
+  "An AI model wrote the configuration and wrappers and chose the acts; the shared Peachjam adapter does the parsing. No model wrote, summarised or transformed legal text."
  ]
 }
